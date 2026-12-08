@@ -54,14 +54,36 @@ Jawaban memakai arti Stallings (AC ← AC + isi memori) dan menyebut asumsi ini 
   Nama: …, NIM: … kosong), lalu jawaban per nomor.
 - Asumsi opcode 0101 = "Add to AC from Memory" dipakai dan disebut di jawaban.
 
+### Keputusan tambahan saat pengerjaan (8 Des 2026, diputuskan sendiri sesuai arahan pengguna)
+- Baris **Kelas** di kop juga dikosongkan (titik-titik), karena soal mencantumkan beberapa kelas
+  (tertulis "IF101, IF101 & IF103") dan kelas mahasiswa tidak diketahui.
+- Tabel soal 2 menampilkan keadaan register/memori **setelah** tiap langkah; nilai yang berubah ditebalkan.
+- Soal 3 dijawab per *pembahasan* (sesi 5–6 vs sesi 7), bukan sekadar perbedaan jenis memori,
+  karena soal menanyakan "perbedaan antara kedua pembahasan tersebut".
+- Metadata penulis bawaan python-docx dikosongkan, agar meta file nanti berisi data mahasiswa sendiri.
+
 ## Pertanyaan terbuka
 - Tidak ada.
 
 ## Status
 - [x] Bahan disalin, rencana dibuat
-- [ ] Jawaban no 1–3
-- [ ] Lembar jawaban `.docx`
-- [ ] Ekspor PDF (setelah identitas diisi)
+- [x] Jawaban no 1–3 (trace no 2 diverifikasi dengan skrip Python)
+- [x] Lembar jawaban `.docx` → `Jawaban_UTS_AOK.docx` (A4, TNR 12, margin 2,5 cm, 3 halaman; tata letak dicek lewat render PDF)
+- [ ] Ekspor PDF (setelah identitas diisi) – oleh mahasiswa
+
+## Ringkasan hasil
+- **No 1**: arsitektur = atribut yang terlihat pemrogram (*apa*: set instruksi, bit data, I/O, pengalamatan);
+  organisasi = unit operasional & interkoneksinya (*bagaimana*); contoh instruksi perkalian; + struktur & fungsi komputer.
+- **No 2**: 6 langkah (3 × fetch–execute), PC awal 300:
+  1945 → AC = 0004 (load M[945]); 5946 → AC = 0004 + 0005 = 0009 (add M[946]); 2946 → M[946] = 0009 (store).
+  **Nilai akhir = 0009, disimpan di alamat 946** (menggantikan 0005); PC akhir 303.
+- **No 3**: tabel 9 aspek (materi, letak/akses CPU, teknologi, metode akses, volatilitas, kecepatan,
+  kapasitas & biaya, fokus masalah, contoh) + paragraf penutup: internal = fokus kecepatan, eksternal = fokus
+  kapasitas & keandalan (RAID); saling melengkapi dalam hierarki memori.
 
 ## Tugas mahasiswa
-1. Isi nama & NIM, ekspor PDF dengan nama `NAMA NIM.pdf`, unggah ke LMS.
+1. Buka `Jawaban_UTS_AOK.docx` di Word, isi **Kelas, Nama, NIM** di kop.
+2. Baca ulang dan sesuaikan kalimatnya dengan bahasa sendiri (ada aturan anti-plagiat; meta file & history
+   dicek). Pastikan paham trace no 2 karena bisa ditanyakan.
+3. Ekspor ke PDF dengan nama file `NAMA NIM.pdf` (contoh: `NAMA LENGKAP 26xxxxxxxx.pdf`), cek hasilnya.
+4. Unggah PDF ke LMS sebelum **Minggu, 20 Des 2026 23.59 WIB**.
