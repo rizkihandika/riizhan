@@ -75,3 +75,17 @@ Catatan ini dipakai agar pengerjaan bisa dilanjutkan di sesi baru. Hanya untuk m
 4. Unggah PDF ke LMS sebelum **Minggu, 20 Des 2026 23.59 WIB** (tidak ada perpanjangan).
 5. (Opsional) Bila ingin mengubah flowchart: edit `program/flowchart_soal5.dot`, render ulang dengan
    `dot -Tpng -Gdpi=200 flowchart_soal5.dot -o flowchart_soal5.png`, lalu ganti gambar di docx.
+
+## Review (8 Des 2026)
+Tidak ada temuan yang perlu diperbaiki; berkas jawaban tidak diubah.
+- Kesesuaian soal: no 1–5 terjawab; transkrip inti soal di bawah tiap heading cocok dengan PDF soal (hal. 2 soal hanya
+  lembar pengesahan/tanda tangan). Kop (mata kuliah, prodi, kelas, dosen) sesuai soal; Nama/NIM kosong.
+- Kebenaran (dicek ulang dengan skrip Python): trace no 2 → 1, 5, 14, 30, **55**; no 3 → 500.000: diskon 50.000/bayar
+  450.000, 1.000.000: 150.000/850.000 (batas 199.999 → 0%, 200.000 → 10%); no 4 → (80,90,85) = 85,5 A, (70,65,80) = 71 C.
+- Flowchart no 5: alur sama dengan pseudocode no 4 (3 decision ≥85/≥75/≥60, cabang Ya → A/B/C, Tidak terakhir → D, semua
+  bergabung sebelum Output); simbol benar (terminator bulat, I/O jajargenjang, proses persegi, keputusan belah ketupat).
+  Gambar di docx identik (md5) dengan `program/flowchart_soal5.png`.
+- RPS: materi sesi 1–6 (algoritma, struktur dasar & bentuk penulisan, flowchart, pseudocode, variabel/tipe, operator);
+  percabangan/perulangan dipakai sebatas struktur dasar algoritma (sesi 2) dan memang diminta soal. Panjang jawaban wajar.
+- Format: konversi ke PDF 4 halaman A4, tabel/gambar utuh, tidak ada teks terpotong. Nama file kumpul `UTS_PD_<Nama>.pdf`
+  sudah tercatat di Tugas mahasiswa.
