@@ -43,7 +43,7 @@ def main():
 <section class="sampul"><div class="label">MODUL BELAJAR</div><div class="judul">$title$</div>
 <div class="sub">$subtitle$</div><div class="garis"></div>
 <div class="meta">$if(matkul)$$matkul$<br>$endif$$if(kode)$$kode$<br>$endif$$if(dosen)$Dosen: $dosen$<br>$endif$$if(semester)$$semester$<br>$endif$$if(sumber)$<span style="font-size:9.5pt;color:#777">$sumber$</span>$endif$</div></section>
-$if(toc)$<nav id="TOC">$toc$</nav>$endif$
+$if(table-of-contents)$<nav id="TOC">$table-of-contents$</nav>$endif$
 $body$
 </body></html>""")
         css = open(os.path.join(HERE, "modul.css"), encoding="utf-8").read()
