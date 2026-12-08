@@ -1,0 +1,13 @@
+# Hasil kompilasi C/C++
+*.exe
+*.o
+a.out
+
+# File sementara Office / LibreOffice
+~$*
+.~lock.*
+
+# Lain-lain
+__pycache__/
+.DS_Store
+Thumbs.db
