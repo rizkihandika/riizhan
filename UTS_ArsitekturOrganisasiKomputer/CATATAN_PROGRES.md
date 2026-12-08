@@ -87,3 +87,15 @@ Jawaban memakai arti Stallings (AC ← AC + isi memori) dan menyebut asumsi ini 
    dicek). Pastikan paham trace no 2 karena bisa ditanyakan.
 3. Ekspor ke PDF dengan nama file `NAMA NIM.pdf` (contoh: `NAMA LENGKAP 26xxxxxxxx.pdf`), cek hasilnya.
 4. Unggah PDF ke LMS sebelum **Minggu, 20 Des 2026 23.59 WIB**.
+
+## Review (8 Des 2026)
+- **Kelengkapan:** soal 1, 2, 3 semua dijawab; data tabel soal 2 (dicek dari render gambar soal) dan opcode
+  sesuai. Lembar jawaban tidak menyalin teks soal (cukup judul "Soal 1–3"); dibiarkan, tidak diwajibkan soal.
+- **Kebenaran:** trace soal 2 diverifikasi ulang secara independen dengan skrip Python (PC, IR, AC, M[945],
+  M[946] tiap langkah) → cocok seluruhnya; nilai akhir 0009 di alamat 946, PC akhir 303. Tabel soal 3 sesuai
+  Stallings (akses acak vs akses langsung, volatilitas, kecepatan ns vs ms).
+- **RPS:** no 1 = sesi 1, no 2 = sesi 3–4, no 3 = sesi 5–6 & 7; materi sesi 9 hanya disebut sekilas. Panjang wajar.
+- **Format – diperbaiki:** kop "Tahun Ajaran 2026/2027" → "Tahun Ajaran 2026" dan Prodi "Informatika PJJ S1"
+  → "S1 PJJ Informatika", agar sama persis dengan kop soal. Nama/NIM/Kelas tetap kosong; metadata penulis kosong.
+- **Tata letak:** dikonversi ke PDF (3 halaman) dan dicek per halaman: tabel utuh, tidak ada teks terpotong.
+- Tidak ada perubahan pada tugas mahasiswa.
