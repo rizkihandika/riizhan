@@ -10,11 +10,13 @@ Catatan ini dipakai agar pengerjaan bisa dilanjutkan di sesi baru.
 
 ## Status
 - [x] Kode project `KasirRestoran/` (FormUtama, FormBayar, FormStruk, ModulUtil) – lolos kompilasi (Option Strict On).
-- [ ] Pratinjau tata letak form (Mono + Xvfb, hanya untuk cek layout).
-- [ ] Lembar jawaban `Jawaban_UTS_Pemrograman_Visual.docx`.
-- [ ] Naskah video `Naskah_Video.md`.
+- [x] Lembar jawaban `Jawaban_UTS_Pemrograman_Visual.docx` (kotak screenshot & link video masih kosong).
+- [x] Naskah video `Naskah_Video.md`.
+- [ ] Pratinjau tampilan form belum dilakukan (server Linux tidak bisa menjalankan WinForms) – cek langsung di Visual Studio.
 
 ## Tugas mahasiswa (tidak bisa dikerjakan di server)
 1. Buka `KasirRestoran/KasirRestoran.sln` di Visual Studio, jalankan (F5).
-2. Ambil screenshot → tempel di lembar jawaban Soal 2.
-3. Rekam video sesuai naskah → unggah → tempel link di Soal 3.
+   Jika diminta .NET Framework 4.8 targeting pack: Visual Studio Installer → workload ".NET desktop development".
+2. Ambil 5 screenshot (lihat Soal 2) → tempel di lembar jawaban.
+3. Rekam video sesuai `Naskah_Video.md` → unggah → tempel link di Soal 3.
+4. Isi nama dan NIM.
