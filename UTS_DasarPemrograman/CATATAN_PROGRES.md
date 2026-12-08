@@ -37,16 +37,41 @@ Catatan ini dipakai agar pengerjaan bisa dilanjutkan di sesi baru. Hanya untuk m
 - No 4: grade memakai perbandingan `>=` (A jika ≥85, B jika ≥75, C jika ≥60, selain itu D), sesuai rentang soal.
 - Identitas (nama/NIM) **dikosongkan**, diisi sendiri oleh mahasiswa (disetujui pengguna, 8 Des 2026).
 - Lembar jawaban sederhana: kop (Mata Kuliah, Kelas, Dosen, Nama: …, NIM: … kosong), lalu jawaban per nomor.
+- Keputusan saat pengerjaan (8 Des 2026, diputuskan sendiri sesuai instruksi pengguna "putuskan sendiri, catat"):
+  - No 2: variabel bertipe `integer`; trace memakai baris "Awal" (jumlah = 0) lalu i = 1..5.
+  - No 3: selain `diskon`, juga dihitung `bayar ← total − diskon` (tambahan kecil, memperjelas hasil).
+  - No 4: asumsi tambahan nilai UTS/UAS/Tugas berskala 0–100 (ditulis satu kalimat bersama asumsi `>=`).
+  - Di bawah tiap heading "Soal n" ditulis ulang inti soal (miring) agar mudah dinilai.
+  - Pseudocode: tabel 1 sel berlatar abu muda, Courier New 10,5, kata kunci (`if`, `then`, `for`, `read`, …) tebal.
+  - Flowchart dibuat dengan graphviz (layout `neato`, posisi simbol dikunci) agar semua garis lurus; cabang
+    A/B/C bergabung lewat garis kanan ke satu titik sebelum Output. Ditaruh di halaman sendiri (hal. 4).
 
 ## Pertanyaan terbuka
 - Tidak ada.
 
 ## Status
 - [x] Bahan disalin, rencana dibuat
-- [ ] Jawaban no 1–4
-- [ ] Flowchart no 5 (gambar)
-- [ ] Lembar jawaban `.docx`
-- [ ] Ekspor PDF (setelah nama diisi)
+- [x] Jawaban no 1–4 (hitungan dicek skrip)
+- [x] Flowchart no 5 (gambar) → `program/flowchart_soal5.png` + sumber `program/flowchart_soal5.dot`
+- [x] Lembar jawaban `.docx` → `Jawaban_UTS_DasarPemrograman.docx` (4 halaman A4, tata letak dicek lewat PDF)
+- [ ] Ekspor PDF (setelah nama diisi) – oleh mahasiswa
+
+## Ringkasan hasil (8 Des 2026)
+- No 1: satu paragraf (fokus ke masalah tanpa sintaks, kesalahan logika ketahuan lewat tracing, tidak terikat bahasa,
+  jadi dokumentasi).
+- No 2: `PROGRAM JumlahKuadrat`, perulangan `for i ← 1 to 5`. Trace 1..5: jumlah 0 → 1 → 5 → 14 → 30 → **55** (dicek skrip).
+- No 3: `PROGRAM HitungDiskon`, if–else bertingkat. Contoh: 500.000 → 10% → diskon 50.000, bayar 450.000;
+  1.000.000 → 15% → diskon 150.000, bayar 850.000.
+- No 4: `PROGRAM NilaiMahasiswa`, if–else bertingkat 3 lapis. Contoh: (80, 90, 85) → 85,5 → A; (70, 65, 80) → 71 → C.
+- No 5: flowchart dari no 4 (Mulai → Input → proses nilai → 3 decision Ya/Tidak → grade A/B/C/D → Output → Selesai).
+- Catatan: PDF uji di server memakai font pengganti (Liberation), jadi panah ← tampak kecil; di Word dengan
+  Times New Roman/Courier New asli tampil normal. Skrip pembuat docx tidak disimpan di repo (ada di scratchpad sesi).
 
 ## Tugas mahasiswa
-1. Isi nama (dan NIM bila perlu), ekspor PDF `UTS_PD_<Nama>.pdf`, unggah ke LMS.
+1. Buka `Jawaban_UTS_DasarPemrograman.docx`, isi **Nama** dan **NIM** di kop (ganti titik-titik).
+2. Baca sekilas jawaban (4 halaman); pastikan flowchart di halaman 4 tampil utuh.
+3. Ekspor ke PDF (Word: File → Save As / Export → PDF) dengan nama **`UTS_PD_<Nama>.pdf`**,
+   contoh `UTS_PD_RiadSahara.pdf` (nama tanpa spasi).
+4. Unggah PDF ke LMS sebelum **Minggu, 20 Des 2026 23.59 WIB** (tidak ada perpanjangan).
+5. (Opsional) Bila ingin mengubah flowchart: edit `program/flowchart_soal5.dot`, render ulang dengan
+   `dot -Tpng -Gdpi=200 flowchart_soal5.dot -o flowchart_soal5.png`, lalu ganti gambar di docx.

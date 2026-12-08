@@ -1,0 +1,56 @@
+// Flowchart Soal 5 (UTS Pemrograman Dasar) - dari algoritma Soal 4 (nilai & grade mahasiswa)
+// Render ulang: dot -Tpng -Gdpi=200 flowchart_soal5.dot -o flowchart_soal5.png
+// Posisi simbol dikunci (pos="x,y!" dalam inci) agar semua garis lurus dan rapi.
+digraph Flowchart_Soal5 {
+    graph [layout=neato, splines=line, bgcolor="white", pad=0.15];
+    node  [fontname="DejaVu Sans", fontsize=13, style=filled, fillcolor="white", penwidth=1.4, margin="0.15,0.06"];
+    edge  [fontname="DejaVu Sans", fontsize=12, penwidth=1.3, arrowsize=0.8];
+
+    // Terminator (Mulai / Selesai)
+    mulai   [label="Mulai",   shape=box, style="rounded,filled", width=1.4, pos="0,0!"];
+    selesai [label="Selesai", shape=box, style="rounded,filled", width=1.4, pos="0,-8.5!"];
+
+    // Input / output
+    input  [label="Input uts, uas, tugas", shape=parallelogram, pos="0,-0.95!"];
+    output [label="Output nilai, grade",   shape=parallelogram, pos="0,-7.55!"];
+
+    // Proses
+    hitung [label="nilai ← 0.3 × uts + 0.4 × uas + 0.3 × tugas", shape=box, pos="0,-1.9!"];
+    gA [label="grade ← 'A'", shape=box, pos="3.2,-2.95!"];
+    gB [label="grade ← 'B'", shape=box, pos="3.2,-4.0!"];
+    gC [label="grade ← 'C'", shape=box, pos="3.2,-5.05!"];
+    gD [label="grade ← 'D'", shape=box, pos="0,-6.05!"];
+
+    // Keputusan (decision)
+    d1 [label="nilai ≥ 85 ?", shape=diamond, margin="0.05,0.03", pos="0,-2.95!"];
+    d2 [label="nilai ≥ 75 ?", shape=diamond, margin="0.05,0.03", pos="0,-4.0!"];
+    d3 [label="nilai ≥ 60 ?", shape=diamond, margin="0.05,0.03", pos="0,-5.05!"];
+
+    // Titik bantu untuk garis gabungan (tidak tampak sebagai simbol)
+    node [shape=point, width=0.02, height=0.02, label=""];
+    jA [pos="4.5,-2.95!"];
+    jB [pos="4.5,-4.0!"];
+    jC [pos="4.5,-5.05!"];
+    jM [pos="4.5,-6.8!"];
+    m  [pos="0,-6.8!"];
+
+    // Alur utama
+    mulai -> input -> hitung -> d1;
+    d1 -> d2 [taillabel="Tidak", labelangle=-75, labeldistance=2.6];
+    d2 -> d3 [taillabel="Tidak", labelangle=-75, labeldistance=2.6];
+    d3 -> gD [taillabel="Tidak", labelangle=-75, labeldistance=2.6];
+    d1 -> gA [label="Ya"];
+    d2 -> gB [label="Ya"];
+    d3 -> gC [label="Ya"];
+
+    // Penggabungan semua cabang menuju output
+    gA -> jA [arrowhead=none];
+    gB -> jB [arrowhead=none];
+    gC -> jC [arrowhead=none];
+    jA -> jB [arrowhead=none];
+    jB -> jC [arrowhead=none];
+    jC -> jM [arrowhead=none];
+    jM -> m;
+    gD -> m  [arrowhead=none];
+    m -> output -> selesai;
+}
