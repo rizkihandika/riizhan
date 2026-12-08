@@ -12,7 +12,7 @@ ada di `CATATAN_PROGRES.md` di dalam folder masing-masing, jadi catatannya tidak
 | `UTS_PemrogramanVisual/` | Pemrograman Visual | – | Project VB.NET + lembar jawaban + video | lihat catatan | ✅ Selesai (tinggal screenshot, video, identitas) |
 | `UTS_ArsitekturOrganisasiKomputer/` | Arsitektur & Organisasi Komputer | Dr. Dwi Prasetyo | 3 soal esai (konsep, fetch-execute, memori) | PDF `NAMA NIM` | ⏳ Rencana siap |
 | `UTS_DasarPemrograman/` | Pemrograman Dasar | Dr. Tri Wahyu W. | 4 algoritma + 1 flowchart | PDF `UTS_PD_Nama.pdf` | ⏳ Rencana siap |
-| `UTS_AljabarLinier/` | Aljabar Linier | Ir. Endah Tri Esthi H. | 5 soal matriks (butuh NIM) | PDF `Nama_NIM_jenis soal`, maks 2 hal, TNR 12, spasi 1 | ⏳ Rencana siap, NIM diminta di awal sesi |
+| `UTS_AljabarLinier/` | Aljabar Linier | Ir. Endah Tri Esthi H. | 5 soal matriks (butuh NIM) | PDF `Nama_NIM_jenis soal`, maks 2 hal, TNR 12, spasi 1 | ⏳ Rencana siap (set Ganjil, X = 6, Y = 1) |
 | `UTS_AlgoritmaPemrograman/` | Algoritma & Pemrograman | Yunan Fauzi Wijaya | 5 program C++ + screenshot | PDF (tidak ditentukan) | ⏳ Rencana siap |
 | `UTS_PTKI/` | Pengantar Teknologi Komunikasi & Informatika | Winarsih | 4 studi kasus + video | PDF `UTS_PTKI_NIM_NAMA.pdf` | ⏳ Rencana siap – mode bimbingan (soal melarang Generative AI) |
 
@@ -31,8 +31,6 @@ UTS_<Matkul>/
 Ketik perintah seperti ini di sesi baru:
 
 > Kerjakan UTS **Arsitektur dan Organisasi Komputer** (folder `UTS_ArsitekturOrganisasiKomputer`).
-
-Khusus Aljabar Linier, sertakan NIM (minimal 2 digit terakhir) karena X dan Y diambil dari situ.
 
 Keputusan umum (berlaku semua matkul): identitas dikosongkan dan diisi sendiri; lembar jawaban dibuat
 sederhana (tidak ada template LMS); PTKI dikerjakan dengan mode bimbingan.

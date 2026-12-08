@@ -16,7 +16,14 @@ Catatan ini dipakai agar pengerjaan bisa dilanjutkan di sesi baru. Hanya untuk m
 
 ## X dan Y dari NIM
 Kotak NIM di soal ada 12; **X = kotak ke-11 (kuning)**, **Y = kotak ke-12 (hijau)** = dua digit terakhir NIM.
-→ **Perlu NIM dari pengguna** (dan konfirmasi set Ganjil/Genap) sebelum mengerjakan.
+
+**NIM: 250401010361** (12 digit, pas 12 kotak; diberikan pengguna 8 Des 2026)
+→ **X = 6, Y = 1, X + Y = 7** · digit terakhir 1 (ganjil) → kerjakan **set Ganjil**.
+→ NIM diisi di lembar jawaban & nama file; **nama tetap dikosongkan**.
+
+Soal Ganjil no 4–5 setelah substitusi (cek ulang saat sesi):
+- No 4: A = [[2, −5, 6], [8, −7, −10], [1, 8, 3]], B = [[−6, 4, 8], [−6, 12, 10], [7, −15, −1]] → Aᵀ − B
+- No 5: A = [[2, −5, 6], [1, −7, −10], [8, 7, 9]] → det A (minor–kofaktor)
 
 ## Ringkasan soal (disalin dari PDF, sudah dicek dengan gambar)
 
@@ -42,7 +49,7 @@ Kotak NIM di soal ada 12; **X = kotak ke-11 (kuning)**, **Y = kotak ke-12 (hijau
 | Determinan minor–kofaktor (no 3, det A) | Sesi 7: determinan orde 2–3, minor/kofaktor, ekspansi Laplace |
 
 ## Rencana jawaban
-- Output: `Jawaban_UTS_ALIN_<ganjil|genap>.docx` → PDF `<Nama>_<NIM>_<ganjil|genap>.pdf`.
+- Output: `Jawaban_UTS_ALIN_ganjil.docx` → PDF `<Nama>_250401010361_ganjil.pdf` (nama diisi mahasiswa).
 - Langkah ringkas tapi lengkap (karena dinilai cara), muat **≤ 2 halaman**, TNR 12, spasi 1.
 - Semua hasil dihitung ulang dengan skrip Python (pecahan eksak) sebelum ditulis.
 - No 3: hitung AB dulu, lalu AB + C, lalu ekspansi kofaktor baris 1.
@@ -58,11 +65,11 @@ Kotak NIM di soal ada 12; **X = kotak ke-11 (kuning)**, **Y = kotak ke-12 (hijau
 - Nama dikosongkan, diisi sendiri. NIM tetap dibutuhkan untuk menghitung X dan Y.
 
 ## Pertanyaan terbuka
-- **NIM** (minimal 2 digit terakhir) → minta di awal sesi ALIN. Tanpa ini soal 4–5 tidak bisa dihitung.
+- Tidak ada.
 
 ## Status
 - [x] Bahan disalin, soal ditranskrip, rencana dibuat
-- [ ] Dapat NIM + set soal
+- [x] Dapat NIM + set soal (X = 6, Y = 1, set Ganjil)
 - [ ] Hitung & verifikasi no 1–5
 - [ ] Lembar jawaban `.docx` (≤ 2 halaman)
 - [ ] Ekspor PDF
