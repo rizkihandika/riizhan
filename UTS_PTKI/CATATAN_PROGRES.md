@@ -38,12 +38,24 @@ tabel PK/FK jadi, atau flowchart jadi.
 | 04-12-2026 | Rani | 19 | Demam | 38,9 C |
 
 ## Rencana (mode bimbingan)
-- Sesi 1: buat `PANDUAN_BELAJAR.md` berisi, per soal, konsep RPS yang relevan + daftar poin yang harus ada
+- Sesi 1 (selesai): buat `PANDUAN_BELAJAR.md` berisi, per soal, konsep RPS yang relevan + daftar poin yang harus ada
   + pertanyaan pemandu (tanpa kalimat jawaban jadi).
 - Mahasiswa menulis jawaban sendiri dan menaruhnya di folder ini (mis. `jawaban_saya.docx`).
 - Sesi 2: Claude memeriksa jawaban itu dan memberi catatan (benar/kurang apa/salah konsep), tidak menulis ulang.
 - Flowchart soal 4 digambar sendiri (draw.io / Word). Claude memeriksa kelengkapan simbol & alurnya.
 - Video: dibuat mahasiswa.
+
+## Keputusan sesi panduan (8 Des 2026, diputuskan Claude sesuai instruksi pengguna)
+- Panduan berbasis judul materi RPS sesi 2–7 + referensi RPS (Laudon, O'Brien, Morley). Istilah yang tidak
+  dirinci di RPS (12 karakteristik ekonomi digital Tapscott, 4 pilar literasi digital, ciri kualitas
+  informasi, simbol flowchart) diberi definisi umum + catatan "cocokkan dengan modul LMS".
+- Data pasien soal 2 **tidak** diolah Claude (tidak ada hitungan, tabel ringkasan, atau grafik); hanya langkah kerja
+  dan pertanyaan pemandu (mis. cek rentang tanggal vs "1 minggu", batas suhu demam).
+- Soal 1c: Claude tidak memilih model; panduan hanya memuat definisi ketiga model + kriteria pembanding.
+- Soal 3b/4a: tidak ada tabel PK/FK atau flowchart jadi; hanya definisi, format penyajian, dan checklist.
+- Lembar jawaban kosong: kop + label sub-soal (poin) + placeholder instruksi abu-abu (mis. "[Tulis jawaban sendiri di sini]");
+  tanpa teks soal dan tanpa isi jawaban. Kop memakai "Prodi : Informatika PJJ S1" (sesuai RPS).
+- Video: panduan menyarankan soal yang prosesnya visual (4a, 3b, atau 2b); pilihan akhir oleh mahasiswa.
 
 ## Pertanyaan terbuka
 - Tidak ada.
@@ -51,10 +63,14 @@ tabel PK/FK jadi, atau flowchart jadi.
 ## Status
 - [x] Bahan disalin, soal ditranskrip, rencana dibuat
 - [x] Keputusan mode kerja: bimbingan
-- [ ] `PANDUAN_BELAJAR.md`
-- [ ] Review jawaban mahasiswa
+- [x] `PANDUAN_BELAJAR.md` (konsep RPS, checklist, pertanyaan pemandu, kesalahan umum per sub-soal 1a–4c;
+      cara kerja, checklist pengumpulan, tips video)
+- [x] `Lembar_Jawaban_PTKI_kosong.docx` (kop + heading 1a–4c, kosong; TNR 12, A4)
+- [ ] Review jawaban mahasiswa ← **berikutnya: menunggu `UTS_PTKI/jawaban_saya.docx` dari mahasiswa**
+      (Claude memberi catatan benar/kurang/salah konsep, tidak menulis ulang)
 
 ## Tugas mahasiswa
-1. Tulis jawaban sendiri, gambar flowchart soal 4.
+1. Pelajari `PANDUAN_BELAJAR.md`, tulis jawaban sendiri di `Lembar_Jawaban_PTKI_kosong.docx`
+   (buat tabel/grafik 2b dan flowchart 4a sendiri), simpan sebagai `UTS_PTKI/jawaban_saya.docx`.
 2. Rekam video pengerjaan 1 soal, tulis link-nya di lembar jawaban.
 3. Ekspor PDF `UTS_PTKI_<NIM>_<NAMA>.pdf`, unggah ke LMS.
