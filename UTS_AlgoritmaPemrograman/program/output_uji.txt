@@ -1,0 +1,87 @@
+OUTPUT UJI PROGRAM - UTS Algoritma dan Pemrograman
+Dikompilasi: g++ -std=c++98 -Wall -Wextra -pedantic (tanpa error/warning).
+Output di bawah adalah hasil eksekusi program; teks setelah tanda ":" pada baris input
+adalah data yang diketik pengguna (diakhiri Enter).
+
+============================================================
+Soal 1  (program/soal1.cpp)
+============================================================
+--- Data uji | input yang diketik: Andi Pratama Putra, 19
+Masukkan nama lengkap : Andi Pratama Putra
+Masukkan umur         : 19
+
+Halo, Andi Pratama Putra! Selamat datang.
+Umur Anda sekarang 19 tahun.
+Tahun depan umur Anda 20 tahun.
+
+============================================================
+Soal 2  (program/soal2.cpp)
+============================================================
+--- Data uji 1 (lulus) | input yang diketik: 80, 75, 90
+Masukkan nilai tugas : 80
+Masukkan nilai UTS   : 75
+Masukkan nilai UAS   : 90
+
+Nilai akhir : 82.50
+Grade       : B
+Keterangan  : LULUS
+
+--- Data uji 2 (grade D, tidak lulus) | input yang diketik: 50, 45, 60
+Masukkan nilai tugas : 50
+Masukkan nilai UTS   : 45
+Masukkan nilai UAS   : 60
+
+Nilai akhir : 52.50
+Grade       : D
+Keterangan  : TIDAK LULUS
+
+============================================================
+Soal 3  (program/soal3.cpp)
+============================================================
+--- Data uji 1 | input yang diketik: 7
+Masukkan angka: 7
+Positif
+
+--- Data uji 2 | input yang diketik: 0
+Masukkan angka: 0
+Nol
+
+--- Data uji 3 | input yang diketik: -3
+Masukkan angka: -3
+Negatif
+
+============================================================
+Soal 4  (program/soal4.cpp)
+============================================================
+--- Data uji 1 | input yang diketik: 5, 12, -4, 25, 7, 18
+Masukkan jumlah bilangan (n) : 5
+Bilangan ke-1 : 12
+Bilangan ke-2 : -4
+Bilangan ke-3 : 25
+Bilangan ke-4 : 7
+Bilangan ke-5 : 18
+
+Jumlah            : 58
+Rata-rata         : 11.60
+Bilangan terbesar : 25
+
+--- Data uji 2 (n tidak valid) | input yang diketik: 0
+Masukkan jumlah bilangan (n) : 0
+Nilai n harus lebih dari 0.
+
+============================================================
+Soal 5  (program/soal5.cpp)
+============================================================
+--- Data uji 1 | input yang diketik: 5
+Masukkan Jumlah Baris : 5
+1 * 3 * 5
+1 * 3 *
+1 * 3
+1 *
+1
+
+--- Data uji 2 | input yang diketik: 3
+Masukkan Jumlah Baris : 3
+1 * 3
+1 *
+1
