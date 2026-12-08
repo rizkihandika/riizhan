@@ -102,3 +102,18 @@ Soal Ganjil no 4–5 setelah substitusi (sudah dicek ulang 8 Des 2026):
 2. Ekspor ke PDF dengan nama **`<Nama>_250401010361_ganjil.pdf`** (contoh format dosen: `Fesa_123_ganjil`).
 3. Cek PDF **masih ≤ 2 halaman** setelah nama diisi, dan matriks tampil rapi (huruf TNR 12, spasi 1,0).
 4. Unggah PDF ke LMS sebelum **20 Des 2026 23.59 WIB**, lalu pastikan file yang terunggah benar.
+
+## Review (8 Des 2026)
+Hasil review independen: **tidak ada temuan yang perlu diperbaiki**; lembar jawaban tidak diubah.
+- **X, Y & set soal:** kotak NIM di soal = 12, X = kotak ke-11 (kuning) = 6, Y = kotak ke-12 (hijau) = 1 → cocok.
+  Soal tidak menulis aturan pemilihan set Ganjil/Genap; tetap dipakai keputusan digit terakhir NIM (1 → Ganjil).
+- **Transkrip soal:** dibandingkan dengan render PDF hal. 1 → no 1–5 set Ganjil cocok angka per angka (X, Y tersubstitusi benar).
+- **Perhitungan:** semua dihitung ulang dengan sympy (eksak), termasuk langkah antara (entri perkalian no 1 & AB no 3,
+  hasil B₃⁽²⁾ dan B₂⁽⁻³⁾, M₁₁–M₁₃, C₁₁–C₁₃, Aᵀ dan selisih per entri no 4) → semua benar
+  (no 1 = O, no 3 = 374, no 5 = 837).
+- **RPS:** metode sesuai sesi 3 (operasi & transpose), sesi 5 (OBE), sesi 7 (determinan minor–kofaktor); ringkas.
+- **Format:** A4, margin 2 cm, semua run TNR 12 pt, spasi tunggal (hanya paragraf pemisah antar-tabel exact 2–3 pt);
+  PDF LibreOffice = **2 halaman**, kedua halaman dicek visual (matriks & superskrip terbaca, tidak terpotong).
+  Kop lengkap & konsisten; nama file kumpul tetap `<Nama>_250401010361_ganjil.pdf`.
+- Catatan: tafsiran notasi B₃⁽²⁾₂⁽⁻³⁾ tetap sesuai keputusan yang disetujui pengguna (asumsi ditulis di jawaban).
+- Status & tugas mahasiswa tidak berubah.
