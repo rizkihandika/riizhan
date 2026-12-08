@@ -21,11 +21,14 @@ Kotak NIM di soal ada 12; **X = kotak ke-11 (kuning)**, **Y = kotak ke-12 (hijau
 → **X = 6, Y = 1, X + Y = 7** · digit terakhir 1 (ganjil) → kerjakan **set Ganjil**.
 → NIM diisi di lembar jawaban & nama file; **nama tetap dikosongkan**.
 
-Soal Ganjil no 4–5 setelah substitusi (cek ulang saat sesi):
+Soal Ganjil no 4–5 setelah substitusi (sudah dicek ulang 8 Des 2026):
 - No 4: A = [[2, −5, 6], [8, −7, −10], [1, 8, 3]], B = [[−6, 4, 8], [−6, 12, 10], [7, −15, −1]] → Aᵀ − B
 - No 5: A = [[2, −5, 6], [1, −7, −10], [8, 7, 9]] → det A (minor–kofaktor)
 
 ## Ringkasan soal (disalin dari PDF, sudah dicek dengan gambar)
+
+> 8 Des 2026: transkrip set Ganjil dicek ulang angka per angka dengan render PDF hal. 1 (150 & 300 dpi),
+> termasuk notasi no 2 `B₃⁽²⁾₂⁽⁻³⁾` → **cocok, tidak ada perbedaan**.
 
 ### Set Ganjil
 1. A = [[1, 1], [−1, 1]], B = [[1, 0], [0, 1]] → (A+B)(A−B) − (A−B)(A+B)
@@ -64,15 +67,38 @@ Soal Ganjil no 4–5 setelah substitusi (cek ulang saat sesi):
   Nama: …, NIM: …, Jenis soal), lalu jawaban per nomor.
 - Nama dikosongkan, diisi sendiri. NIM tetap dibutuhkan untuk menghitung X dan Y.
 
+### Keputusan tambahan (diputuskan agen, 8 Des 2026 – pengguna minta agen memutuskan sendiri bila ragu)
+- Matriks ditulis dengan **tabel kecil tanpa border** (kurung siku/garis det dari border sel), bukan persamaan
+  OMML, supaya semua teks tetap Times New Roman 12 dan tampil sama di Word maupun LibreOffice.
+- Determinan no 3 & no 5 dengan **ekspansi kofaktor baris ke-1** (M₁₁, M₁₂, M₁₃ → C₁₁, C₁₂, C₁₃).
+- No 1 ditulis sampai entri perkalian 2×2; no 3 entri AB ditulis lengkap (mis. 1·3 + 2·4 + 3·5).
+- **Pemisah halaman** dipasang sebelum no 3 (hal. 1 = kop + no 1–2, hal. 2 = no 3–5) agar tidak ada nomor
+  terpotong antarhalaman; kedua halaman masih punya sisa ruang (aman bila nama panjang).
+- Pemisah antar-tabel = paragraf kosong 12 pt dengan tinggi baris kecil (exact 2–3 pt), hanya untuk jarak.
+
 ## Pertanyaan terbuka
 - Tidak ada.
 
 ## Status
 - [x] Bahan disalin, soal ditranskrip, rencana dibuat
 - [x] Dapat NIM + set soal (X = 6, Y = 1, set Ganjil)
-- [ ] Hitung & verifikasi no 1–5
-- [ ] Lembar jawaban `.docx` (≤ 2 halaman)
-- [ ] Ekspor PDF
+- [x] Hitung & verifikasi no 1–5 (skrip sympy, eksak; det kofaktor = det sympy)
+- [x] Lembar jawaban `Jawaban_UTS_ALIN_ganjil.docx` (A4, margin 2 cm, TNR 12, spasi 1,0; lolos validasi OOXML)
+- [x] Cek PDF hasil konversi LibreOffice: **2 halaman** (uji nama panjang + pemisah setinggi 1 baris: tetap 2 halaman)
+- [ ] PDF final (menunggu nama diisi mahasiswa)
+
+## Hasil akhir (X = 6, Y = 1)
+1. (A+B)(A−B) − (A−B)(A+B) = [[−1, 2], [−2, −1]] − [[−1, 2], [−2, −1]] = **[[0, 0], [0, 0]]** (matriks nol; B = I)
+2. B₃⁽²⁾ → [[2, −1, 3], [1, 4, −2], [−6, 4, 10]]; lalu B₂⁽⁻³⁾ → **[[2, −1, 3], [−3, −12, 6], [−6, 4, 10]]**
+3. AB = [[26, 23, 20], [49, 54, 36], [46, 41, 35]]; AB + C = [[30, 25, 21], [52, 56, 37], [50, 42, 36]];
+   M₁₁ = 462, M₁₂ = 22, M₁₃ = −616 → C₁₁ = 462, C₁₂ = −22, C₁₃ = −616;
+   det = 13860 − 550 − 12936 = **374**
+4. Aᵀ = [[2, 8, 1], [−5, −7, 8], [6, −10, 3]]; Aᵀ − B = **[[8, 4, −7], [1, −19, −2], [−1, 5, 4]]**
+5. A = [[2, −5, 6], [1, −7, −10], [8, 7, 9]]; M₁₁ = 7, M₁₂ = 89, M₁₃ = 63 → C₁₁ = 7, C₁₂ = −89, C₁₃ = 63;
+   det A = 14 + 445 + 378 = **837**
 
 ## Tugas mahasiswa
-1. Isi identitas, ekspor PDF dengan nama `Nama_NIM_jenis soal`, unggah ke LMS.
+1. Buka `Jawaban_UTS_ALIN_ganjil.docx`, isi **Nama** (ganti titik-titik di kop). NIM & jenis soal sudah terisi.
+2. Ekspor ke PDF dengan nama **`<Nama>_250401010361_ganjil.pdf`** (contoh format dosen: `Fesa_123_ganjil`).
+3. Cek PDF **masih ≤ 2 halaman** setelah nama diisi, dan matriks tampil rapi (huruf TNR 12, spasi 1,0).
+4. Unggah PDF ke LMS sebelum **20 Des 2026 23.59 WIB**, lalu pastikan file yang terunggah benar.
