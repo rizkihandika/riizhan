@@ -87,3 +87,20 @@ Contoh pola soal 5 (n = 5):
 3. Isi Nama dan NIM di kop.
 4. Ekspor PDF dengan nama `UTS_Algoritma dan Pemrograman_<NAMA>_<NIM>.pdf` (kompres bila terlalu besar),
    unggah ke LMS sebelum **Minggu, 20 Des 2026 pukul 23.59 WIB**.
+
+## Review (8 Des 2026)
+Hasil: **tidak ada temuan yang perlu diperbaiki**; tidak ada file kode/docx yang diubah.
+- Kesesuaian soal: no 1–5 lengkap dijawab (penjelasan, kode, data uji, output, kotak screenshot). Transkrip kode
+  soal 3 (17 baris) identik dengan soal asli; prompt & pola soal 5 ("Masukkan Jumlah Baris : 5") sama dengan contoh soal.
+- Kebenaran: kelima program dikompilasi ulang `g++ -std=c++98 -Wall -Wextra -pedantic` → tanpa warning; dijalankan
+  lewat pseudo-terminal dengan data uji → output identik dengan `program/output_uji.txt`. Hitungan dicek manual
+  (82,50 B; 52,50 D; jumlah 58, rata-rata 11,60, terbesar 25). Kasus tepi: soal 2 semua kombinasi nilai bulat 0–100
+  cocok dengan grade harapan (hitung integer 3a+3b+4c), batas 85/85/85 → A, 70/70/70 → B; soal 4 semua negatif
+  (-5, -2, -9 → terbesar -2), n = 1, n = 0; soal 5 n = 1 dan n = 6 benar, n ≤ 0 tidak mencetak pola (wajar).
+- Kode di lembar jawaban identik teks dengan `soal1.cpp` … `soal5.cpp`.
+- RPS: konstruksi dalam sesi 1–7 (I/O, if-else, for, nested loop, `%`). Catatan: tipe `string` (sesi 12–13 RPS)
+  tetap dipakai di soal 1 karena `getline(cin, …)` yang diminta soal memerlukannya — tidak bisa dihindari.
+- Format: kop konsisten, Nama/NIM kosong, metadata author kosong, 7 kotak screenshot putus-putus berisi instruksi;
+  9 halaman dirender ke PNG, kode tidak terpotong dan font monospace terbaca. Nama file kumpul
+  `UTS_Algoritma dan Pemrograman_<NAMA>_<NIM>.pdf` sudah tercatat sesuai Petunjuk soal.
+- Status & tugas mahasiswa di atas tetap berlaku.
