@@ -10,11 +10,11 @@ ada di `CATATAN_PROGRES.md` di dalam folder masing-masing, jadi catatannya tidak
 | Folder | Mata kuliah | Dosen | Isi | Format kumpul | Status |
 |---|---|---|---|---|---|
 | `UTS_PemrogramanVisual/` | Pemrograman Visual | – | Project VB.NET + lembar jawaban + video | lihat catatan | ✅ Selesai (tinggal screenshot, video, identitas) |
-| `UTS_ArsitekturOrganisasiKomputer/` | Arsitektur & Organisasi Komputer | Dr. Dwi Prasetyo | 3 soal esai (konsep, fetch-execute, memori) | PDF `NAMA NIM` | ⏳ Rencana siap |
-| `UTS_DasarPemrograman/` | Pemrograman Dasar | Dr. Tri Wahyu W. | 4 algoritma + 1 flowchart | PDF `UTS_PD_Nama.pdf` | ⏳ Rencana siap |
-| `UTS_AljabarLinier/` | Aljabar Linier | Ir. Endah Tri Esthi H. | 5 soal matriks (butuh NIM) | PDF `Nama_NIM_jenis soal`, maks 2 hal, TNR 12, spasi 1 | ⏳ Rencana siap (set Ganjil, X = 6, Y = 1) |
-| `UTS_AlgoritmaPemrograman/` | Algoritma & Pemrograman | Yunan Fauzi Wijaya | 5 program C++ + screenshot | PDF (tidak ditentukan) | ⏳ Rencana siap |
-| `UTS_PTKI/` | Pengantar Teknologi Komunikasi & Informatika | Winarsih | 4 studi kasus + video | PDF `UTS_PTKI_NIM_NAMA.pdf` | ⏳ Rencana siap – mode bimbingan (soal melarang Generative AI) |
+| `UTS_ArsitekturOrganisasiKomputer/` | Arsitektur & Organisasi Komputer | Dr. Dwi Prasetyo | 3 soal esai (konsep, fetch-execute, memori) | PDF `NAMA NIM` | ✅ Selesai (tinggal kelas/nama/NIM & PDF) |
+| `UTS_DasarPemrograman/` | Pemrograman Dasar | Dr. Tri Wahyu W. | 4 algoritma + 1 flowchart | PDF `UTS_PD_Nama.pdf` | ✅ Selesai (tinggal nama/NIM & PDF) |
+| `UTS_AljabarLinier/` | Aljabar Linier | Ir. Endah Tri Esthi H. | 5 soal matriks (butuh NIM) | PDF `Nama_NIM_jenis soal`, maks 2 hal, TNR 12, spasi 1 | ✅ Selesai – set Ganjil, 2 hal. (tinggal nama & PDF) |
+| `UTS_AlgoritmaPemrograman/` | Algoritma & Pemrograman | Yunan Fauzi Wijaya | 5 program C++ + screenshot | PDF `UTS_Nama MK_NAMA_NIM` | ✅ Selesai (tinggal screenshot, identitas, PDF) |
+| `UTS_PTKI/` | Pengantar Teknologi Komunikasi & Informatika | Winarsih | 4 studi kasus + video | PDF `UTS_PTKI_NIM_NAMA.pdf` | 🟡 Panduan + lembar kosong siap – menunggu jawaban mahasiswa (mode bimbingan, soal melarang Generative AI) |
 
 ## Struktur tiap folder
 
@@ -38,4 +38,5 @@ sederhana (tidak ada template LMS); PTKI dikerjakan dengan mode bimbingan.
 Claude akan membaca `CATATAN_PROGRES.md` folder itu saja, mengerjakan sesuai rencana,
 lalu memperbarui catatan progres dan tabel status di atas.
 
-Urutan yang disarankan (dari yang paling ringan): AOK → Dasar Pemrograman → Aljabar Linier → Algoritma & Pemrograman → PTKI.
+Semua mata kuliah sudah dikerjakan (8 Des 2026). Sisa pekerjaan mahasiswa ada di bagian "Tugas mahasiswa"
+tiap `CATATAN_PROGRES.md`. PTKI: tulis jawaban sendiri di `UTS_PTKI/jawaban_saya.docx`, lalu minta Claude memeriksanya.
