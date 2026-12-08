@@ -48,15 +48,17 @@ Kotak NIM di soal ada 12; **X = kotak ke-11 (kuning)**, **Y = kotak ke-12 (hijau
 - No 3: hitung AB dulu, lalu AB + C, lalu ekspansi kofaktor baris 1.
 - Cek panjang halaman dengan konversi ke PDF (LibreOffice) sebelum selesai.
 
-## Keputusan / asumsi
-- Notasi **B₃⁽²⁾₂⁽⁻³⁾** ambigu. Rencana default: dua operasi baris elementer berurutan —
-  B₃⁽²⁾ = baris ke-3 dikali 2, lalu B₂⁽⁻³⁾ = baris ke-2 dikali −3. Asumsi ditulis di jawaban.
-  Jika modul sesi 5 memakai arti lain (mis. B₃₂⁽ᵏ⁾ = baris 3 ditambah k × baris 2), ikuti modul.
+## Keputusan / asumsi (disetujui pengguna, 8 Des 2026)
+- Notasi **B₃⁽²⁾₂⁽⁻³⁾** dipakai arti default: dua operasi baris elementer berurutan —
+  B₃⁽²⁾ = baris ke-3 dikali 2, lalu B₂⁽⁻³⁾ = baris ke-2 dikali −3. Asumsi ditulis satu kalimat di jawaban.
+- Set soal ditentukan dari **digit terakhir NIM**: ganjil → set Ganjil, genap → set Genap
+  (kecuali dosen menetapkan lain).
+- Tidak ada template dari LMS → buat **lembar jawaban sederhana**: kop (Mata Kuliah, Kelas, Dosen,
+  Nama: …, NIM: …, Jenis soal), lalu jawaban per nomor.
+- Nama dikosongkan, diisi sendiri. NIM tetap dibutuhkan untuk menghitung X dan Y.
 
 ## Pertanyaan terbuka
-- NIM (atau minimal 2 digit terakhir) dan set soal **Ganjil/Genap** yang harus dikerjakan.
-- Arti notasi B₃⁽²⁾₂⁽⁻³⁾ menurut modul/PPT sesi 5 (jika ada contoh).
-- Ada template "Lembar Jawaban UTS" dari LMS? Jika ada, unggah ke `bahan/`.
+- **NIM** (minimal 2 digit terakhir) → minta di awal sesi ALIN. Tanpa ini soal 4–5 tidak bisa dihitung.
 
 ## Status
 - [x] Bahan disalin, soal ditranskrip, rencana dibuat

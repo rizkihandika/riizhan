@@ -40,8 +40,13 @@ Contoh pola soal 5 (n = 5):
 - No 3: tabel "baris – kesalahan – perbaikan" (bahasa sendiri), lalu kode yang benar.
 - Program pendek, komentar seperlunya, gaya sesuai materi.
 
-## Keputusan
-- Identitas dikosongkan kecuali diberikan.
+## Keputusan (disetujui pengguna, 8 Des 2026)
+- Identitas (nama/NIM) **dikosongkan**, diisi sendiri oleh mahasiswa.
+- Lembar jawaban sederhana: kop (Mata Kuliah, Kelas, Dosen, Nama: …, NIM: … kosong), lalu jawaban per nomor.
+- Nama file default `UTS_AlgoPro_<NIM>_<Nama>.pdf` (ganti bila LMS menetapkan lain).
+
+## Pertanyaan terbuka
+- Tidak ada.
 
 ## Status
 - [x] Bahan disalin, rencana dibuat

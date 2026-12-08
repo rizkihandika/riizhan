@@ -4,9 +4,10 @@ Catatan ini dipakai agar pengerjaan bisa dilanjutkan di sesi baru. Hanya untuk m
 
 ## ⚠️ Perhatian: aturan soal
 Petunjuk no. 3 di soal: **"Dilarang menggunakan Generate AI, jika menggunakannya maka nilai 0."**
-Karena itu mata kuliah ini **belum dikerjakan**. Mode kerja menunggu keputusan pengguna.
-Usulan: **mode bimbingan**. Claude menyiapkan ringkasan konsep RPS per soal dan poin yang perlu dibahas,
-lalu memeriksa jawaban yang ditulis sendiri oleh mahasiswa (benar/kurang apa). Claude tidak menulis jawaban akhir.
+**Keputusan (disetujui pengguna, 8 Des 2026): mode bimbingan.**
+Claude menyiapkan ringkasan konsep RPS per soal dan poin yang perlu dibahas, lalu memeriksa jawaban
+yang ditulis sendiri oleh mahasiswa (benar/kurang apa). Claude **tidak** menulis kalimat jawaban akhir,
+tabel PK/FK jadi, atau flowchart jadi.
 
 ## Info ujian
 - Dosen tutor: Winarsih, S.Si., MMSI · Kelas IF102 · Sifat: Mandiri – Questions Base
@@ -36,19 +37,21 @@ lalu memeriksa jawaban yang ditulis sendiri oleh mahasiswa (benar/kurang apa). C
 | 03-12-2026 | Dewi | 28 | Demam | 38,8 C |
 | 04-12-2026 | Rani | 19 | Demam | 38,9 C |
 
-## Rencana (setelah keputusan mode)
-- Mode bimbingan: `PANDUAN_BELAJAR.md` berisi, per soal, konsep RPS yang relevan + daftar poin yang harus ada
-  (tanpa kalimat jawaban jadi). Setelah mahasiswa menulis jawaban sendiri, Claude memeriksanya.
-- Flowchart soal 4 digambar sendiri (draw.io / Word). Claude bisa memeriksa kelengkapan simbol & alurnya.
+## Rencana (mode bimbingan)
+- Sesi 1: buat `PANDUAN_BELAJAR.md` berisi, per soal, konsep RPS yang relevan + daftar poin yang harus ada
+  + pertanyaan pemandu (tanpa kalimat jawaban jadi).
+- Mahasiswa menulis jawaban sendiri dan menaruhnya di folder ini (mis. `jawaban_saya.docx`).
+- Sesi 2: Claude memeriksa jawaban itu dan memberi catatan (benar/kurang apa/salah konsep), tidak menulis ulang.
+- Flowchart soal 4 digambar sendiri (draw.io / Word). Claude memeriksa kelengkapan simbol & alurnya.
 - Video: dibuat mahasiswa.
 
 ## Pertanyaan terbuka
-- Mode kerja PTKI: mode bimbingan (usulan) atau dilewati?
+- Tidak ada.
 
 ## Status
 - [x] Bahan disalin, soal ditranskrip, rencana dibuat
-- [ ] Keputusan mode kerja
-- [ ] (mode bimbingan) `PANDUAN_BELAJAR.md`
+- [x] Keputusan mode kerja: bimbingan
+- [ ] `PANDUAN_BELAJAR.md`
 - [ ] Review jawaban mahasiswa
 
 ## Tugas mahasiswa

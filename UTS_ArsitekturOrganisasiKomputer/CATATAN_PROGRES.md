@@ -48,11 +48,14 @@ Jawaban memakai arti Stallings (AC ← AC + isi memori) dan menyebut asumsi ini 
   + 1 paragraf penutup. Pita magnetik & optical (sesi 9) cukup disebut sekilas.
 - Gaya: singkat, seperlunya, bahasa sendiri (bukan salinan modul).
 
-## Keputusan
-- Identitas dikosongkan kecuali diberikan.
+## Keputusan (disetujui pengguna, 8 Des 2026)
+- Identitas (nama/NIM) **dikosongkan**, diisi sendiri oleh mahasiswa.
+- Tidak ada template dari LMS → buat **lembar jawaban sederhana**: kop (Mata Kuliah, Kelas, Dosen,
+  Nama: …, NIM: … kosong), lalu jawaban per nomor.
+- Asumsi opcode 0101 = "Add to AC from Memory" dipakai dan disebut di jawaban.
 
 ## Pertanyaan terbuka
-- Apakah ada template "Lembar Jawaban Ujian" dari LMS? Jika ada, unggah ke `bahan/` dan jawaban diisi ke situ.
+- Tidak ada.
 
 ## Status
 - [x] Bahan disalin, rencana dibuat

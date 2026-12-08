@@ -35,7 +35,11 @@ Catatan ini dipakai agar pengerjaan bisa dilanjutkan di sesi baru. Hanya untuk m
 - No 3: batas 1.000.000 tumpang tindih antara aturan b dan c → dianggap **≥ 1.000.000 dapat 15%**,
   jadi 10% berlaku untuk 200.000 ≤ total < 1.000.000. Asumsi ini ditulis di jawaban.
 - No 4: grade memakai perbandingan `>=` (A jika ≥85, B jika ≥75, C jika ≥60, selain itu D), sesuai rentang soal.
-- Identitas dikosongkan kecuali diberikan.
+- Identitas (nama/NIM) **dikosongkan**, diisi sendiri oleh mahasiswa (disetujui pengguna, 8 Des 2026).
+- Lembar jawaban sederhana: kop (Mata Kuliah, Kelas, Dosen, Nama: …, NIM: … kosong), lalu jawaban per nomor.
+
+## Pertanyaan terbuka
+- Tidak ada.
 
 ## Status
 - [x] Bahan disalin, rencana dibuat
