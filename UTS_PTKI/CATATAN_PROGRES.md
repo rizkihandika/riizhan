@@ -53,8 +53,9 @@ tabel PK/FK jadi, atau flowchart jadi.
   dan pertanyaan pemandu (mis. cek rentang tanggal vs "1 minggu", batas suhu demam).
 - Soal 1c: Claude tidak memilih model; panduan hanya memuat definisi ketiga model + kriteria pembanding.
 - Soal 3b/4a: tidak ada tabel PK/FK atau flowchart jadi; hanya definisi, format penyajian, dan checklist.
-- Lembar jawaban kosong: kop + label sub-soal (poin) + placeholder instruksi abu-abu (mis. "[Tulis jawaban sendiri di sini]");
-  tanpa teks soal dan tanpa isi jawaban. Kop memakai "Prodi : Informatika PJJ S1" (sesuai RPS).
+- Lembar jawaban kosong: kop + teks soal (disalin dari PDF, ditambahkan saat review) + label sub-soal (poin) +
+  placeholder instruksi abu-abu (mis. "[Tulis jawaban sendiri di sini]"); tanpa isi jawaban.
+  Kop memakai "Prodi : Informatika PJJ S1" (sesuai RPS).
 - Video: panduan menyarankan soal yang prosesnya visual (4a, 3b, atau 2b); pilihan akhir oleh mahasiswa.
 
 ## Pertanyaan terbuka
@@ -65,7 +66,7 @@ tabel PK/FK jadi, atau flowchart jadi.
 - [x] Keputusan mode kerja: bimbingan
 - [x] `PANDUAN_BELAJAR.md` (konsep RPS, checklist, pertanyaan pemandu, kesalahan umum per sub-soal 1a–4c;
       cara kerja, checklist pengumpulan, tips video)
-- [x] `Lembar_Jawaban_PTKI_kosong.docx` (kop + heading 1a–4c, kosong; TNR 12, A4)
+- [x] `Lembar_Jawaban_PTKI_kosong.docx` (kop + teks soal + heading 1a–4c, kosong; TNR 12, A4, 4 halaman)
 - [ ] Review jawaban mahasiswa ← **berikutnya: menunggu `UTS_PTKI/jawaban_saya.docx` dari mahasiswa**
       (Claude memberi catatan benar/kurang/salah konsep, tidak menulis ulang)
 
@@ -74,3 +75,17 @@ tabel PK/FK jadi, atau flowchart jadi.
    (buat tabel/grafik 2b dan flowchart 4a sendiri), simpan sebagai `UTS_PTKI/jawaban_saya.docx`.
 2. Rekam video pengerjaan 1 soal, tulis link-nya di lembar jawaban.
 3. Ekspor PDF `UTS_PTKI_<NIM>_<NAMA>.pdf`, unggah ke LMS.
+
+## Review (8 Des 2026)
+Diperiksa: kecakupan soal, larangan jawaban jadi, kesesuaian konsep dengan RPS, format lembar (dikonversi ke PDF, 4 halaman dicek), sinkron catatan.
+- Cakupan: 12 sub-soal (1a–4c) + video, nama file `UTS_PTKI_NIM_NAMA.pdf`, larangan AI/plagiat, tenggat 20 Des 2026 23.59 WIB
+  tercatat di panduan. Transkrip tabel pasien soal 2 di catatan ini dicek ulang dengan gambar di PDF: sesuai.
+- Jawaban jadi: tidak ditemukan. Panduan hanya berisi konsep, checklist, format, dan pertanyaan pemandu; lembar kosong hanya placeholder.
+- Konsep: benar secara umum (12 karakteristik Tapscott, 4 pilar literasi digital, masalah file tradisional Laudon, simbol flowchart).
+- **Perbaikan 1:** lembar jawaban belum memuat teks soal → ditambahkan transkrip lengkap (kasus, tabel pasien soal 2,
+  daftar masalah soal 3, alur bisnis soal 4, teks tiap sub-soal) agar mahasiswa bisa mengecek tidak ada yang terlewat.
+  Typo PDF "memilih menuJika stok…" dipisah menjadi dua butir alur.
+- **Perbaikan 2:** panduan 2c menyebut kualitas informasi "Sesi 4 … menurut referensi RPS", padahal RPS tidak merincinya →
+  diganti "terkait Sesi 4; tidak dirinci di RPS, cocokkan dengan modul LMS".
+- Kop lembar: mata kuliah, prodi, kelas, dosen tutor konsisten dengan soal; Nama/NIM/Link video tetap kosong.
+

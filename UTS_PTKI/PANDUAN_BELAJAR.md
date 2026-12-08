@@ -170,7 +170,7 @@ kategori, garis untuk tren waktu, lingkaran untuk proporsi dengan sedikit katego
 grafik tanpa judul atau label.
 
 ### 2c. Kualitas informasi (5 poin)
-**Konsep (Sesi 4; kualitas informasi menurut referensi RPS).**
+**Konsep (terkait Sesi 4; ciri kualitas informasi tidak dirinci di RPS, jadi cocokkan dengan modul LMS).**
 - *Relevan*: sesuai kebutuhan dan bermanfaat bagi pengambil keputusan tertentu.
 - *Akurat*: bebas dari kesalahan dan bias, serta mencerminkan data yang sebenarnya.
 - *Tepat waktu*: tersedia saat dibutuhkan dan belum usang.
