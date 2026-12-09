@@ -119,11 +119,9 @@ di kotak yang sama.
 
 ### Apa yang diminta
 
-Soal 1 punya dua bagian:
-
-1. **Penjelasan teori**: beda `cin >>` dan `getline(cin, ...)`, serta fungsi `endl` pada `cout`.
-2. **Program**: minta pengguna mengetik **nama lengkap** (boleh ada spasi) dan **umur**, lalu tampilkan
-   sapaan dan **umur tahun depan**.
+Soal 1 punya dua bagian: (1) **teori**, yaitu beda `cin >>` dan `getline(cin, ...)` serta fungsi `endl`;
+(2) **program** yang meminta **nama lengkap** (boleh ada spasi) dan **umur**, lalu menampilkan sapaan dan
+**umur tahun depan**.
 
 ### Penjelasan teori
 
@@ -162,11 +160,9 @@ Karena itu Soal 1 memakai `getline`.
 
 ### Rancangan program
 
-| Bagian | Isi |
-|---|---|
-| Input | `nama` (tipe `string`, dibaca dengan `getline`), `umur` (tipe `int`, dibaca dengan `cin >>`) |
-| Proses | Hitung `umur + 1` |
-| Output | Sapaan "Halo, *nama*!", umur sekarang, umur tahun depan |
+- **Input**: `nama` (tipe `string`, dibaca dengan `getline`) dan `umur` (tipe `int`, dibaca dengan `cin >>`).
+- **Proses**: hitung `umur + 1`.
+- **Output**: sapaan "Halo, *nama*!", umur sekarang, dan umur tahun depan.
 
 ### Langkah menulis program
 
@@ -243,21 +239,16 @@ Tahun depan umur Anda 20 tahun.
 
 ### Apa yang diminta
 
-Program meminta nilai **tugas**, **UTS**, dan **UAS**, lalu:
-
-- menghitung nilai akhir = 30% tugas + 30% UTS + 40% UAS,
-- menentukan grade: A (85 ke atas), B (70 sampai kurang dari 85), C (55 sampai kurang dari 70),
-  D (di bawah 55),
-- menyatakan grade D **tidak lulus**, grade lain lulus,
-- diuji dengan **dua data berbeda** (dua screenshot).
+Program meminta nilai **tugas**, **UTS**, dan **UAS**, menghitung nilai akhir = 30% tugas + 30% UTS + 40% UAS,
+lalu menentukan grade: A (85 ke atas), B (70 sampai kurang dari 85), C (55 sampai kurang dari 70), D (di bawah 55).
+Grade D dinyatakan **tidak lulus**. Program diuji dengan **dua data berbeda** (dua screenshot).
 
 ### Rancangan program
 
-| Bagian | Isi |
-|---|---|
-| Input | `tugas`, `uts`, `uas` (tipe `float`, karena nilai bisa berkoma) |
-| Proses | `nilaiAkhir = 0.3*tugas + 0.3*uts + 0.4*uas`; tentukan `grade` (tipe `char`) dengan `if - else if - else` |
-| Output | Nilai akhir (2 angka di belakang koma), grade, keterangan LULUS / TIDAK LULUS |
+- **Input**: `tugas`, `uts`, `uas` (tipe `float`, karena nilai bisa berkoma).
+- **Proses**: `nilaiAkhir = 0.3*tugas + 0.3*uts + 0.4*uas`, lalu tentukan `grade` (tipe `char`)
+  dengan `if - else if - else`.
+- **Output**: nilai akhir (2 angka di belakang koma), grade, dan keterangan LULUS / TIDAK LULUS.
 
 Persentase diubah menjadi bilangan desimal: 30% = 0.3 dan 40% = 0.4.
 
@@ -378,11 +369,8 @@ Keterangan  : TIDAK LULUS
 
 ### Apa yang diminta
 
-Soal memberi program yang salah. Kamu harus:
-
-1. menemukan **minimal 5** kesalahan,
-2. menjelaskan setiap kesalahan dengan **kalimat sendiri**,
-3. menulis program yang sudah diperbaiki dan menampilkan screenshot outputnya.
+Soal memberi program yang salah. Kamu harus menemukan **minimal 5** kesalahan, menjelaskannya dengan
+**kalimat sendiri**, lalu menulis program yang sudah diperbaiki beserta screenshot outputnya.
 
 ### Program pada soal (diberi nomor baris)
 
@@ -503,17 +491,15 @@ Negatif
 
 ### Apa yang diminta
 
-1. Minta jumlah bilangan `n`.
-2. Dengan perulangan **`for`**, minta pengguna mengetik `n` buah bilangan.
-3. Tampilkan **jumlah**, **rata-rata**, dan **bilangan terbesar**.
+Minta jumlah bilangan `n`, lalu dengan perulangan **`for`** minta pengguna mengetik `n` buah bilangan.
+Setelah itu tampilkan **jumlah**, **rata-rata**, dan **bilangan terbesar**.
 
 ### Rancangan program
 
-| Bagian | Isi |
-|---|---|
-| Input | `n` (`int`), lalu `n` kali `bil` (`int`) di dalam `for` |
-| Proses | Setiap putaran: `jumlah = jumlah + bil`; bila `bil` lebih besar dari `terbesar`, ganti `terbesar`. Setelah `for`: `rata = jumlah / n` (berkoma, `float`) |
-| Output | Jumlah, rata-rata (2 desimal), bilangan terbesar |
+- **Input**: `n` (`int`), lalu `n` kali `bil` (`int`) di dalam `for`.
+- **Proses**: setiap putaran `jumlah = jumlah + bil`, dan bila `bil` lebih besar dari `terbesar`, ganti `terbesar`.
+  Setelah `for` selesai: `rata = jumlah / n` (berkoma, `float`).
+- **Output**: jumlah, rata-rata (2 desimal), dan bilangan terbesar.
 
 Program ini **tidak memakai array**, karena array baru dipelajari setelah UTS. Setiap bilangan langsung
 diproses saat dibaca, jadi tidak perlu disimpan semuanya.
