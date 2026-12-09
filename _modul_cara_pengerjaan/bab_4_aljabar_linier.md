@@ -10,8 +10,8 @@ mtd { padding: 0.12em 0.4em; }
 ```
 
 Bab ini menjelaskan cara mengerjakan UTS Aljabar Linier langkah demi langkah.
-Semua angka di sini sama dengan lembar jawaban yang sudah ada di repo,
-yaitu `UTS_AljabarLinier/Jawaban_UTS_ALIN_ganjil.docx`.
+Semua angka di sini sama dengan lembar jawaban yang sudah ada di repo.
+File lembar jawabannya: `Jawaban_UTS_ALIN_ganjil.docx` di folder `UTS_AljabarLinier`.
 Tujuannya agar kamu paham setiap langkah, bukan sekadar menyalin hasil.
 
 ## Ringkasan Tugas
@@ -59,7 +59,7 @@ Tetap pelajari langkahnya, supaya kamu bisa menjelaskan jawabanmu sendiri.
 
 ::: peringatan
 Jangan membuka file `.docx` lewat Google Docs untuk diubah ke PDF.
-Google Docs sering menggeser tabel kecil yang dipakai untuk menulis matriks,
+Google Docs bisa menggeser tabel kecil yang dipakai untuk menulis matriks,
 sehingga matriks bisa berantakan dan halaman bisa bertambah menjadi 3.
 Pakai Word atau LibreOffice.
 :::
