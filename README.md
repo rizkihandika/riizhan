@@ -40,3 +40,10 @@ lalu memperbarui catatan progres dan tabel status di atas.
 
 Semua mata kuliah sudah dikerjakan dan direview (8 Des 2026; hasil review di bagian "Review" tiap catatan). Sisa pekerjaan mahasiswa ada di bagian "Tugas mahasiswa"
 tiap `CATATAN_PROGRES.md`. PTKI: tulis jawaban sendiri di `UTS_PTKI/jawaban_saya.docx`, lalu minta Claude memeriksanya.
+
+## Modul cara pengerjaan (PDF)
+
+`_modul_cara_pengerjaan/Modul_Cara_Pengerjaan_UTS.pdf` – panduan langkah demi langkah semua tugas UTS
+(1 bab per mata kuliah: maksud soal, cara menyusun jawaban, sisa pekerjaan mahasiswa, checklist).
+Sumber per bab ada di `_modul_cara_pengerjaan/bab_*.md`; bangun ulang dengan `./_modul_cara_pengerjaan/build_modul.sh`
+(butuh pandoc, graphviz, Playwright/Chromium).

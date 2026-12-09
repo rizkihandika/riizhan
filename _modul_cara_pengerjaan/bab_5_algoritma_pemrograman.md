@@ -58,7 +58,7 @@ dengan nama yang benar, (6) unggah sebelum batas waktu.
 3. Buka Dev-C++. Saat pertama kali dibuka, pilih bahasa tampilan dan tema, lalu klik *OK*.
 4. Membuat file baru: menu **File > New > Source File** (atau `Ctrl + N`).
 5. Menyimpan: **File > Save As** (atau `Ctrl + S`). Beri nama, misalnya `soal1.cpp`,
-   dan pastikan jenis file **C++ source files (*.cpp)**.
+   dan pastikan jenis file **C++ source files (\*.cpp)**.
 6. Menjalankan: menu **Execute > Compile & Run** (atau tombol `F11`).
    Program dikompilasi dulu, lalu jendela hitam (konsol) muncul.
 7. Ketik input di jendela konsol, tekan `Enter`. Setelah program selesai muncul tulisan
@@ -757,7 +757,7 @@ Masukkan Jumlah Baris : 3
 6. **Periksa** seluruh dokumen: tidak ada kotak yang masih berisi tulisan "Tempel screenshot",
    kode tidak terpotong, gambar terbaca.
 7. **Simpan sebagai PDF**:
-   - Word: **File > Save As**, pilih jenis **PDF (*.pdf)**. Atau **File > Export > Create PDF/XPS**.
+   - Word: **File > Save As**, pilih jenis **PDF (\*.pdf)**. Atau **File > Export > Create PDF/XPS**.
    - LibreOffice: **File > Export as PDF**.
    - Nama file: `UTS_Algoritma dan Pemrograman_NAMA_NIM.pdf`.
      Contoh: `UTS_Algoritma dan Pemrograman_ANDI PRATAMA_2601234567.pdf`.

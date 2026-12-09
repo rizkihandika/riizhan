@@ -13,11 +13,11 @@ unggah paling lambat sehari sebelumnya agar ada waktu bila internet atau LMS ber
 
 | No | Mata kuliah | Bentuk tugas | Nama file kumpul | Bab |
 |---|---|---|---|---|
-| 1 | Pemrograman Visual | Project VB.NET + lembar jawaban + video | ikuti ketentuan di LMS (soal asli tidak ada di repo) | 1 |
+| 1 | Pemrograman Visual | Project VB.NET + lembar jawaban + video | cocokkan dengan soal di LMS (soal asli tidak ada di repo) | 1 |
 | 2 | Arsitektur dan Organisasi Komputer | 3 soal esai | `NAMA NIM.pdf` | 2 |
 | 3 | Pemrograman Dasar | 4 algoritma + 1 flowchart | `UTS_PD_Nama.pdf` | 3 |
 | 4 | Aljabar Linier | 5 soal matriks (set sesuai NIM) | `Nama_NIM_jenis soal.pdf`, maks. 2 halaman | 4 |
-| 5 | Algoritma dan Pemrograman | 5 program C++ + screenshot | lihat Bab 5 | 5 |
+| 5 | Algoritma dan Pemrograman | 5 program C++ + 7 screenshot | `UTS_Algoritma dan Pemrograman_NAMA_NIM.pdf` | 5 |
 | 6 | Pengantar Teknologi Komunikasi dan Informatika | 4 studi kasus + video | `UTS_PTKI_NIM_NAMA.pdf` | 6 |
 
 ## Letak File di Repo
@@ -55,7 +55,7 @@ Semua lembar jawaban sengaja dikosongkan bagian nama, NIM, dan kelasnya. Buka fi
 ### Menyimpan Word sebagai PDF
 1. Buka file `.docx` di Microsoft Word.
 2. Klik **File > Save As** (atau **Simpan Sebagai**).
-3. Pada kolom **Save as type**, pilih **PDF (*.pdf)**.
+3. Pada kolom **Save as type**, pilih **PDF (\*.pdf)**.
 4. Ketik nama file persis seperti aturan mata kuliah itu (lihat tabel di atas).
 5. Klik **Save**, lalu buka PDF-nya untuk memastikan isinya rapi dan tidak ada halaman kosong.
 
