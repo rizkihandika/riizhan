@@ -65,7 +65,7 @@ RPS juga mencantumkan CPMK 12–14 tentang membangun *website* dan CSS, serta tu
 ## Rencana 16 Sesi
 
 | Sesi | Topik (materi pembelajaran) | Kemampuan akhir yang diharapkan |
-|---|---|---|
+|--|--------------|--------------|
 | 1 | Rancangan perkuliahan, terminologi pemrograman, logika pemecahan masalah | Mengerti rancangan perkuliahan; memahami terminologi pemrograman; memahami logika pemecahan masalah |
 | 2 | Terminologi algoritma, struktur dasar algoritma, bentuk penulisan algoritma | Memahami terminologi dan struktur dasar algoritma; memahami bentuk penulisan algoritma dan menerapkannya pada suatu masalah |
 | 3 | Pengertian flowchart, simbol-simbol flowchart, pengertian simbol-simbol | Memahami flowchart dan simbolnya; menerapkannya untuk menyelesaikan suatu masalah |
@@ -84,28 +84,6 @@ RPS juga mencantumkan CPMK 12–14 tentang membangun *website* dan CSS, serta tu
 | 16 | **UAS** | Asesmen kemampuan akhir sesi 9–15 |
 
 Setiap sesi berbobot 100 menit, metode *Discovery Learning* (DL), dengan bentuk pembelajaran video e-learning, forum diskusi, membaca modul, dan simulasi perangkat lunak. Kuis tiap sesi berupa soal pilihan ganda.
-
-## Komponen Penilaian
-
-| Komponen | Bobot | Keterangan (RPS) |
-|---|---|---|
-| UTS | 25% | Minggu ke-8, materi sesi 1–7 |
-| UAS | 25% | Minggu ke-16, materi sesi 9–15 |
-| Tugas 1 dan 2 | 20% | Minimal 1 tugas mandiri dan 1 tugas kelompok (sebelum dan sesudah UTS) |
-| Kehadiran, sikap, dan perilaku | 10% | Keaktifan dan etika di kelas daring |
-| Tugas besar | 10% | Diberikan sebelum UAS |
-| Kuis | 10% | Setiap pertemuan |
-
-Rubrik nilai huruf pada RPS: A (80,00–100), A− (77,00–79,99), B+ (74,00–76,99), B (71,00–73,99), B− (68,00–70,99), C+ (64,00–67,99), C (56,00–63,99), D (46,00–55,99), E (≤ 45,99).
-
-## Cara Memakai Modul Ini
-
-1. **Mulai dari Materi Prasyarat** bila Anda belum yakin dengan operator aritmetika, persentase, atau logika AND/OR/NOT. Bagian ini singkat, tetapi dipakai terus sepanjang modul.
-2. **Baca bab Sesi 1–7 berurutan.** Setiap bab memuat tujuan belajar, penjelasan bertahap, contoh, kotak *Kesalahan Umum*, *Ringkasan*, dan *Latihan*.
-3. **Kerjakan penelusuran (trace) dengan pensil.** Kemampuan menelusuri algoritma baris demi baris adalah keterampilan terpenting di mata kuliah ini.
-4. **Ketik ulang program C++** di Dev-C++, jangan disalin-tempel. Bandingkan output Anda dengan output di modul (semua output di modul adalah hasil menjalankan program yang sebenarnya).
-5. **Cocokkan latihan** dengan bab *Kunci Jawaban Latihan* setelah mencoba sendiri.
-6. Menjelang ujian, gunakan bab **Persiapan UTS** sebagai ringkasan padat.
 
 ```dot "Gambar 1. Peta keterkaitan materi Dasar Pemrograman"
 digraph G {
@@ -142,6 +120,28 @@ digraph G {
 ```
 
 Garis putus-putus pada Gambar 1 menunjukkan bahwa konsep *pemilihan* dan *pengulangan* sudah dikenalkan sebagai struktur dasar algoritma di Sesi 2 (dalam bentuk algoritma, flowchart, dan pseudocode), lalu dibahas mendalam sebagai struktur kendali program di Sesi 10–11.
+
+## Komponen Penilaian
+
+| Komponen | Bobot | Keterangan (RPS) |
+|---|---|---|
+| UTS | 25% | Minggu ke-8, materi sesi 1–7 |
+| UAS | 25% | Minggu ke-16, materi sesi 9–15 |
+| Tugas 1 dan 2 | 20% | Minimal 1 tugas mandiri dan 1 tugas kelompok (sebelum dan sesudah UTS) |
+| Kehadiran, sikap, dan perilaku | 10% | Keaktifan dan etika di kelas daring |
+| Tugas besar | 10% | Diberikan sebelum UAS |
+| Kuis | 10% | Setiap pertemuan |
+
+Rubrik nilai huruf pada RPS: A (80,00–100), A− (77,00–79,99), B+ (74,00–76,99), B (71,00–73,99), B− (68,00–70,99), C+ (64,00–67,99), C (56,00–63,99), D (46,00–55,99), E (≤ 45,99).
+
+## Cara Memakai Modul Ini
+
+1. **Mulai dari Materi Prasyarat** bila Anda belum yakin dengan operator aritmetika, persentase, atau logika AND/OR/NOT. Bagian ini singkat, tetapi dipakai terus sepanjang modul.
+2. **Baca bab Sesi 1–7 berurutan.** Setiap bab memuat tujuan belajar, penjelasan bertahap, contoh, kotak *Kesalahan Umum*, *Ringkasan*, dan *Latihan*.
+3. **Kerjakan penelusuran (trace) dengan pensil.** Kemampuan menelusuri algoritma baris demi baris adalah keterampilan terpenting di mata kuliah ini.
+4. **Ketik ulang program C++** di Dev-C++, jangan disalin-tempel. Bandingkan output Anda dengan output di modul (semua output di modul adalah hasil menjalankan program yang sebenarnya).
+5. **Cocokkan latihan** dengan bab *Kunci Jawaban Latihan* setelah mencoba sendiri.
+6. Menjelang ujian, gunakan bab **Persiapan UTS** sebagai ringkasan padat.
 
 # Materi Prasyarat
 
@@ -1763,14 +1763,14 @@ Setelah mempelajari bab ini Anda diharapkan mampu:
 
 ```dot "Gambar 15. Variabel sebagai kotak bernama di memori, masing-masing dengan tipe dan nilai"
 digraph G {
-  graph [fontname="Liberation Sans", size="5.6,1.3", rankdir=LR, nodesep=0.15, bgcolor="transparent"];
-  node [fontname="DejaVu Sans Mono", fontsize=10, shape=record, style=filled, fillcolor="#eef3f9", color="#12355b"];
+  graph [fontname="Liberation Sans", size="6.4,1.4", rankdir=TB, nodesep=0.25, bgcolor="transparent"];
+  node [fontname="DejaVu Sans Mono", fontsize=11, shape=record, height=0.55, style=filled, fillcolor="#eef3f9", color="#12355b"];
   a [label="{umur : integer|20}"];
   b [label="{ipk : real|3.47}"];
   c [label="{kelas : char|'B'}"];
   d [label="{nama : string|\"Dewi\"}"];
   e [label="{lulus : boolean|true}"];
-  a -> b -> c -> d -> e [style=invis];
+  {rank=same; a; b; c; d; e;}
 }
 ```
 
@@ -2371,7 +2371,7 @@ Setelah mempelajari bab ini Anda diharapkan mampu menyelesaikan berbagai kasus y
 ## 7.1 Peta Konsep Sesi 1–6
 
 | Sesi | Inti | Keterampilan yang harus dikuasai |
-|---|---|---|
+|--|----------|--------------|
 | 1 | Terminologi pemrograman, logika pemecahan masalah | Menjelaskan istilah; membuat tabel IPO; menyusun langkah penyelesaian |
 | 2 | Algoritma: definisi, ciri, struktur dasar, bentuk penulisan | Menulis algoritma deskriptif; mengenali runtunan/pemilihan/pengulangan; tabel penelusuran |
 | 3 | Flowchart | Memakai simbol yang benar; menggambar alur pemilihan dan pengulangan |
@@ -2771,7 +2771,7 @@ Menyelesaikan kasus yang menggabungkan percabangan, perulangan, dan fungsi, misa
 ## Ringkasan Padat Sesi 1–7
 
 | Sesi | Hal yang wajib diingat |
-|---|---|
+|--|--------------------------|
 | 1 | Program, bahasa pemrograman, sintaks vs semantik, *compiler* vs *interpreter*, tiga jenis kesalahan (sintaks, *runtime*, logika). Tahapan: analisis → algoritma → program → uji → dokumentasi. Algoritma dirancang dulu karena kesalahan logika lebih murah diperbaiki di kertas, tidak terikat bahasa, mudah dikomunikasikan dan ditelusuri. Logika pemecahan masalah: pahami → rencanakan → laksanakan → periksa. |
 | 2 | Algoritma = langkah logis, sistematis, berhingga. Ciri Knuth: *finiteness, definiteness, input, output, effectiveness*. Struktur dasar: runtunan, pemilihan, pengulangan. Bentuk: deskriptif, flowchart, pseudocode. Tabel penelusuran. |
 | 3 | Simbol: terminator (oval), I/O (jajaran genjang), proses (persegi panjang), keputusan (belah ketupat, 2 cabang Ya/Tidak), garis alir, persiapan (segi enam), proses terdefinisi, penghubung (lingkaran), penghubung antarhalaman. |
@@ -2834,7 +2834,7 @@ Jawaban berikut ringkas. Untuk soal membuat algoritma, jawaban Anda boleh berbed
 
 1. Input: uang/kartu dan pilihan tombol minuman. Proses: memeriksa uang cukup dan stok tersedia, menghitung kembalian. Output: minuman, uang kembalian, pesan di layar.
 2. Dekomposisi: baca nilai, jumlahkan, bagi 30. Pola: langkah "baca nilai lalu tambahkan ke jumlah" berulang 30 kali. Abstraksi: yang diperlukan hanya angka nilai (bukan nama, NIM). Algoritma: jumlah ← 0; ulangi 30 kali: baca nilai, jumlah ← jumlah + nilai; rata ← jumlah / 30; tampilkan rata.
-3. (a) 23 div 4 = 5, 23 mod 4 = 3. (b) 5 + 12/4 × 2 − 1 = 5 + 3 × 2 − 1 = 5 + 6 − 1 = 10. (c) (5 + 12) mod 4 × 3 = 17 mod 4 × 3 = 1 × 3 = 3.
+3. \(a) 23 div 4 = 5, 23 mod 4 = 3. (b) 5 + 12/4 × 2 − 1 = 5 + 3 × 2 − 1 = 5 + 6 − 1 = 10. (c) (5 + 12) mod 4 × 3 = 17 mod 4 × 3 = 1 × 3 = 3.
 4. Sepatu: 480.000 × 0,85 = Rp408.000. Baju: 150.000 × 1,06 = Rp159.000.
 5. 250 / 60 = 4,17 → pembulatan ke atas (*ceiling*) = **5** amplop.
 6. p = T, q = F. (a) F; (b) T; (c) ¬p ∨ q = F ∨ F = F; (d) ¬(T ∧ ¬F) = ¬(T ∧ T) = F.
@@ -2842,7 +2842,7 @@ Jawaban berikut ringkas. Untuk soal membuat algoritma, jawaban Anda boleh berbed
 ## Sesi 1
 
 1. *Compiler* menerjemahkan seluruh program sekaligus menjadi kode mesin sebelum dijalankan (C, C++, Pascal); *interpreter* menerjemahkan dan menjalankan baris demi baris (Python, JavaScript).
-2. (a) sintaks; (b) logika (seharusnya `(a + b) / 2`); (c) *runtime*.
+2. \(a) sintaks; (b) logika (seharusnya `(a + b) / 2`); (c) *runtime*.
 3. Input: uangHarian (35.000), hariKuliah (5). Proses: uangMingguan ← uangHarian × hariKuliah. Output: uangMingguan = Rp175.000.
 4. (ember 4 L, ember 9 L): (0,0) → isi 9 L (0,9) → tuang ke 4 L (4,5) → kosongkan 4 L (0,5) → tuang (4,1) → kosongkan 4 L (0,1) → tuang (1,0) → isi 9 L (1,9) → tuang ke 4 L sampai penuh, masuk 3 L (4,6). Ember 9 L berisi 6 liter.
 5. Tiga baris `cout << "..." << endl;` di dalam `main()`, misalnya `cout << "Nama: Rina" << endl;` dan seterusnya.
@@ -2850,14 +2850,14 @@ Jawaban berikut ringkas. Untuk soal membuat algoritma, jawaban Anda boleh berbed
 ## Sesi 2
 
 1. "Sampai rata" tidak terukur dan bergantung penilaian orang, sehingga komputer tidak tahu kapan berhenti. Melanggar *definiteness* (kepastian), dan bisa juga *finiteness*.
-2. (1) Mulai. (2) Baca r. (3) luas = 3,14 × r × r. (4) keliling = 2 × 3,14 × r. (5) Tampilkan luas dan keliling. (6) Selesai. Untuk r = 7: luas = 153,86; keliling = 43,96.
-3. (a) runtunan; (b) pemilihan; (c) pengulangan.
+2. \(1) Mulai. (2) Baca r. (3) luas = 3,14 × r × r. (4) keliling = 2 × 3,14 × r. (5) Tampilkan luas dan keliling. (6) Selesai. Untuk r = 7: luas = 153,86; keliling = 43,96.
+3. \(a) runtunan; (b) pemilihan; (c) pengulangan.
 4. a = 4 → b = 12 → a = 12 − 4 = 8 → b = 8 + 12 = 20. Akhir: **a = 8, b = 20**.
 5. Ganti kondisi menjadi `if i mod 3 = 0 then banyak ← banyak + 1` (dengan `banyak ← 0` di awal, output `banyak`). Untuk N = 10, i yang memenuhi: 3, 6, 9 → **banyak = 3**.
 
 ## Sesi 3
 
-1. (a) keputusan; (b) input/output; (c) penghubung (*on-page connector*); (d) proses terdefinisi (memanggil subprogram).
+1. \(a) keputusan; (b) input/output; (c) penghubung (*on-page connector*); (d) proses terdefinisi (memanggil subprogram).
 2. Mulai → Input panjang, lebar → luas ← panjang × lebar; keliling ← 2 × (panjang + lebar) → Output luas, keliling → Selesai. Untuk 12 dan 5: luas = 60, keliling = 34.
 3. Mulai → Input bil → keputusan `bil mod 5 = 0 ?` → Ya: Output "Kelipatan 5"; Tidak: Output "Bukan kelipatan 5" → gabung → Selesai.
 4. Lama 2: `2 ≤ 2` Ya → biaya 5.000 → `5000 > 25000` Tidak → **5.000**. Lama 8: Tidak → 5.000 + 6 × 3.000 = 23.000 → `23000 > 25000` Tidak → **23.000**.
@@ -2875,8 +2875,8 @@ Jawaban berikut ringkas. Untuk soal membuat algoritma, jawaban Anda boleh berbed
 
 ## Sesi 5
 
-1. (a) sah; (b) tidak, ada simbol `%`; (c) sah (`Return` berbeda dengan kata kunci `return` karena *case sensitive*), tetapi sebaiknya dihindari; (d) tidak, ada spasi; (e) sah.
-2. (a) integer; (b) string; (c) real; (d) string (golongan AB terdiri atas dua huruf; bila hanya A/B/O cukup char); (e) boolean.
+1. \(a) sah; (b) tidak, ada simbol `%`; (c) sah (`Return` berbeda dengan kata kunci `return` karena *case sensitive*), tetapi sebaiknya dihindari; (d) tidak, ada spasi; (e) sah.
+2. \(a) integer; (b) string; (c) real; (d) string (golongan AB terdiri atas dua huruf; bila hanya A/B/O cukup char); (e) boolean.
 3. x = 14, y = 14 − 4 = 10, x = 14 − 10 = 4. Akhir **x = 4, y = 10**: tiga baris itu **menukar** nilai x dan y tanpa variabel bantu.
 4. Output: `2 1 2.25`.
 5. Contoh:
@@ -2892,10 +2892,10 @@ Jawaban berikut ringkas. Untuk soal membuat algoritma, jawaban Anda boleh berbed
 ## Sesi 6
 
 1. Operan: `luas`, `0.5`, `alas`, `tinggi`. Operator: `←` (penugasan), `*` (dua kali).
-2. (a) 9 / 2 = 4, 4 × 3 = 12, 15 + 12 = **27**; (b) 24 / 6 = **4**; (c) 3 + 6 = **9**; (d) 3 × 2 = 6, 6 % 4 = 2, 7 − 2 = **5**.
-3. (a) true && false = **false**; (b) true || false = **true**; (c) false || false = **false**; (d) 8 > 7 = true, !(false) = true → **true**.
-4. (a) m = 3 + 2 = **5**, k = **4**; (b) k = **4**, m = 4 + 2 = **6**; (c) k = **12** (m tidak berubah).
-5. (a) `(x + y) / (x - y)`; (b) `0.5 * m * v * v`; (c) `nilai >= 60 && nilai <= 100`; (d) `h != 'a' && h != 'i' && h != 'u' && h != 'e' && h != 'o'` (perhatikan: memakai `&&`, bukan <code>&#124;&#124;</code>, sesuai De Morgan).
+2. \(a) 9 / 2 = 4, 4 × 3 = 12, 15 + 12 = **27**; (b) 24 / 6 = **4**; (c) 3 + 6 = **9**; (d) 3 × 2 = 6, 6 % 4 = 2, 7 − 2 = **5**.
+3. \(a) true && false = **false**; (b) true || false = **true**; (c) false || false = **false**; (d) 8 > 7 = true, !(false) = true → **true**.
+4. \(a) m = 3 + 2 = **5**, k = **4**; (b) k = **4**, m = 4 + 2 = **6**; (c) k = **12** (m tidak berubah).
+5. \(a) `(x + y) / (x - y)`; (b) `0.5 * m * v * v`; (c) `nilai >= 60 && nilai <= 100`; (d) `h != 'a' && h != 'i' && h != 'u' && h != 'e' && h != 'o'` (perhatikan: memakai `&&`, bukan <code>&#124;&#124;</code>, sesuai De Morgan).
 
 ## Sesi 7
 
@@ -2975,7 +2975,7 @@ Deskripsi:
    write(tarif)
 ```
 
-(a) 2,4 km, pukul 14: jarakBulat = 3 → tarif 12.000; malam? Tidak → **Rp12.000**. (b) 7,2 km, pukul 23: jarakBulat = 8 → 12.000 + 5 × 4.000 = 32.000; malam? Ya → 32.000 + 3.200 = **Rp35.200**.
+\(a) 2,4 km, pukul 14: jarakBulat = 3 → tarif 12.000; malam? Tidak → **Rp12.000**. (b) 7,2 km, pukul 23: jarakBulat = 8 → 12.000 + 5 × 4.000 = 32.000; malam? Ya → 32.000 + 3.200 = **Rp35.200**.
 
 **U4.** Mulai → Input jarak, jam → jarakBulat ← ceil(jarak) → keputusan `jarakBulat ≤ 3 ?` (Ya: tarif ← 12000; Tidak: tarif ← 12000 + (jarakBulat − 3) × 4000) → gabung → keputusan `jam ≥ 22 or jam < 5 ?` (Ya: tarif ← tarif × 1,1; Tidak: langsung) → gabung → Output tarif → Selesai. Polanya sama dengan flowchart tarif parkir (Gambar 13).
 
@@ -3021,7 +3021,7 @@ Menit: 135
 # Glosarium
 
 | Istilah | Arti singkat |
-|---|---|
+|-------|-----------------|
 | Abstraksi | Mengambil informasi penting dan membuang detail yang tidak relevan. |
 | Algoritma | Urutan langkah logis dan sistematis untuk menyelesaikan masalah. |
 | Asosiativitas | Arah pengerjaan operator berprioritas sama (kiri ke kanan atau kanan ke kiri). |
