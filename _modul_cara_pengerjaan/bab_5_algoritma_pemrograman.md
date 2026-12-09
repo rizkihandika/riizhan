@@ -423,11 +423,11 @@ Nomor baris ditambahkan agar mudah menunjuk letak kesalahan.
    error beserta nomor barisnya. Contoh pesan dari compiler GCC (yang juga dipakai Dev-C++):
 
 ```text
-soal3.cpp:2:20: error: expected ‘;’ before ‘int’
-soal3.cpp:6:1: error: expected initializer before ‘cout’
-soal3.cpp:7:8: error: ‘angka’ was not declared in this scope
-soal3.cpp:12:1: error: ‘else’ without a previous ‘if’
-soal3.cpp:15:18: error: expected ‘;’ before ‘return’
+soal3_asli.cpp:2:20: error: expected ';' before 'int'
+soal3_asli.cpp:6:1: error: expected initializer before 'cout'
+soal3_asli.cpp:7:8: error: 'angka' was not declared in this scope
+soal3_asli.cpp:12:1: error: 'else' without a previous 'if'
+soal3_asli.cpp:15:18: error: expected ';' before 'return'
 ```
 
 3. Perbaiki error paling atas, kompilasi lagi, lalu ulangi. Satu kesalahan bisa memunculkan error
