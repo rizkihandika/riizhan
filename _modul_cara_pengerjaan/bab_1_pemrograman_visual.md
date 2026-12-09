@@ -196,7 +196,8 @@ dan bisa menjelaskannya di video.
    dengan gradasi merah ke oranye dan menulis judul.
 
    ```vbnet
-   Private Sub pnlHeader_Paint(sender As Object, e As PaintEventArgs) Handles pnlHeader.Paint
+   Private Sub pnlHeader_Paint(sender As Object, e As PaintEventArgs) _
+           Handles pnlHeader.Paint
        Dim area As Rectangle = pnlHeader.ClientRectangle
        Using kuas As New LinearGradientBrush(area, Color.DarkRed, Color.Orange,
                                              LinearGradientMode.Horizontal)
@@ -443,7 +444,7 @@ lebih aman.
    lalu klik kanan folder `KasirRestoran` → **Compress to ZIP file** (Windows 10:
    **Send to → Compressed (zipped) folder**).
 6. Simpan lembar jawaban sebagai PDF: **File → Save As → Browse** → pada **Save as type** pilih
-   **PDF (*.pdf)** → beri nama sesuai ketentuan LMS → **Save**.
+   **PDF (\*.pdf)** → beri nama sesuai ketentuan LMS → **Save**.
 7. Buka PDF hasilnya. Periksa: lima gambar tampil, link video bisa diklik, nama dan NIM terisi.
 8. Unggah file ke LMS sebelum **Minggu, 20 Desember 2026 pukul 23.59 WIB**. Jangan menunggu
    menit terakhir.

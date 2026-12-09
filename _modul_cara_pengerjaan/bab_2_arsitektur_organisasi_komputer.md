@@ -231,8 +231,8 @@ Beberapa istilah singkat:
 
 ```dot "Gambar 2. Hierarki memori: makin ke atas makin cepat dan mahal, makin ke bawah makin besar dan murah"
 digraph H {
-  size="6.5,6"; rankdir=TB; nodesep=0.3; ranksep=0.25;
-  node[fontname="Liberation Sans", fontsize=11, shape=box, style="filled", width=3.2];
+  size="6.5,6"; ratio=compress; rankdir=TB; nodesep=0.15; ranksep=0.08; margin=0;
+  node[fontname="Liberation Sans", fontsize=10, shape=box, style="filled", width=3.2, height=0.3];
   edge[style=invis];
   r[label="Register", fillcolor="#cfe0f5", width=1.6];
   c[label="Cache (L1/L2/L3)", fillcolor="#dbe8f7", width=2.2];

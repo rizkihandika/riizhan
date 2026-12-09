@@ -160,14 +160,7 @@ untuk masukan 1, 2, 3, 4, 5. Jangan lupa bagian kedua.
 
 ### Langkah menyusun jawaban
 
-1. **Identifikasi IPO.**
-
-   | Bagian | Isi |
-   |---|---|
-   | Input | 5 bilangan, dibaca satu per satu |
-   | Proses | Kuadratkan tiap bilangan, tambahkan ke jumlah |
-   | Output | Jumlah semua hasil kuadrat |
-
+1. **Identifikasi IPO.** Input: 5 bilangan, dibaca satu per satu. Proses: kuadratkan tiap bilangan, tambahkan ke jumlah. Output: jumlah semua hasil kuadrat.
 2. **Tentukan variabel** (semua `integer`):
    `i` (pencacah 1 s.d. 5), `bilangan` (bilangan yang dibaca), `kuadrat` (hasil kuadrat),
    `jumlah` (total hasil kuadrat).
@@ -256,14 +249,7 @@ dalam satu kalimat di jawaban. Itu tanda Anda membaca soal dengan teliti.
 
 ### Langkah menyusun jawaban
 
-1. **Identifikasi IPO.**
-
-   | Bagian | Isi |
-   |---|---|
-   | Input | Total pembelian |
-   | Proses | Tentukan persen diskon, hitung diskon, hitung yang harus dibayar |
-   | Output | Besar diskon dan total bayar |
-
+1. **Identifikasi IPO.** Input: total pembelian. Proses: tentukan persen diskon, hitung diskon, hitung yang harus dibayar. Output: besar diskon dan total bayar.
 2. **Tentukan variabel** (semua `real`, karena bisa pecahan): `total`, `persen`, `diskon`, `bayar`.
 3. **Susun percabangan dari batas terkecil.**
    - Cek dulu `total < 200000`. Jika benar, persen = 0.
@@ -363,14 +349,7 @@ Lembar jawaban menulis dua asumsi dalam satu kalimat:
 
 ### Langkah menyusun jawaban
 
-1. **Identifikasi IPO.**
-
-   | Bagian | Isi |
-   |---|---|
-   | Input | Nilai UTS, UAS, Tugas |
-   | Proses | Hitung nilai akhir berbobot, tentukan grade |
-   | Output | Nilai akhir dan grade |
-
+1. **Identifikasi IPO.** Input: nilai UTS, UAS, dan Tugas. Proses: hitung nilai akhir berbobot, tentukan grade. Output: nilai akhir dan grade.
 2. **Tentukan variabel**: `uts, uas, tugas : real`, `nilai : real`, `grade : char`
    (`char` karena grade hanya satu huruf).
 3. **Tulis rumus** `nilai ← 0.3 * uts + 0.4 * uas + 0.3 * tugas`.
@@ -538,13 +517,10 @@ digraph Flowchart_Soal5 {
 
 Ikuti panah dengan jari Anda:
 
-1. **Mulai** → **Input**: uts = 70, uas = 65, tugas = 80.
-2. **Proses**: nilai = 21 + 26 + 24 = 71.
-3. **nilai ≥ 85 ?** → 71 ≥ 85 Salah → ikuti panah **Tidak** (turun).
-4. **nilai ≥ 75 ?** → 71 ≥ 75 Salah → ikuti panah **Tidak** (turun).
-5. **nilai ≥ 60 ?** → 71 ≥ 60 Benar → ikuti panah **Ya** (ke kanan) → **grade ← 'C'**.
-6. Dari kotak grade C, ikuti garis kanan ke bawah sampai titik gabungan.
-7. **Output**: tampil 71 dan C → **Selesai**.
+1. **Mulai** → **Input** uts = 70, uas = 65, tugas = 80 → **Proses** nilai = 21 + 26 + 24 = 71.
+2. **nilai ≥ 85 ?** Salah → panah **Tidak** (turun). **nilai ≥ 75 ?** Salah → panah **Tidak** (turun).
+3. **nilai ≥ 60 ?** Benar → panah **Ya** (ke kanan) → **grade ← 'C'**.
+4. Dari kotak grade C, ikuti garis kanan ke bawah sampai titik gabungan → **Output** 71 dan C → **Selesai**.
 
 Hasilnya sama dengan trace pseudocode soal 4. Itu tanda flowchart dan algoritma sudah konsisten.
 
