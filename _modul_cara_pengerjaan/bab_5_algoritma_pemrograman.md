@@ -22,19 +22,15 @@ Isi soal dan bobotnya:
 
 | No | Yang diminta | Materi | Bobot | Screenshot |
 |---|---|---|---|---|
-| 1 | Jelaskan `cin >>`, `getline`, dan `endl`; program nama lengkap + umur tahun depan | Input/output | 15 | 1 |
-| 2 | Program nilai akhir (30% tugas + 30% UTS + 40% UAS) dan grade A/B/C/D | Tipe data, `if` | 20 | 2 (dua data uji) |
-| 3 | Temukan minimal 5 kesalahan program, jelaskan, tulis versi benar | Struktur dasar, `if` | 20 | 1 |
-| 4 | Input n bilangan dengan `for`; tampilkan jumlah, rata-rata, terbesar | Perulangan `for` | 20 | 1 |
-| 5 | Pola segitiga terbalik, angka genap diganti `*`, uji n = 5 dan n = 3 | Nested loop, `%` | 25 | 2 (n = 5 dan n = 3) |
+| 1 | Teori `cin >>`, `getline`, `endl`; program nama + umur tahun depan | Input/output | 15 | 1 |
+| 2 | Nilai akhir (30% tugas + 30% UTS + 40% UAS) dan grade | Tipe data, `if` | 20 | 2 |
+| 3 | Temukan minimal 5 kesalahan, jelaskan, perbaiki | Struktur dasar, `if` | 20 | 1 |
+| 4 | n bilangan dengan `for`: jumlah, rata-rata, terbesar | Perulangan `for` | 20 | 1 |
+| 5 | Pola segitiga terbalik, genap diganti `*` (n = 5 dan 3) | Nested loop, `%` | 25 | 2 |
 
-File yang sudah ada di repo:
-
-| File | Isi |
-|---|---|
-| `Jawaban_UTS_AlgoPro.docx` | Lembar jawaban lengkap: penjelasan, kode, data uji, output, dan 7 kotak kosong untuk screenshot |
-| `program/soal1.cpp` ... `soal5.cpp` | Kode program tiap soal (sudah diuji, tanpa error) |
-| `program/output_uji.txt` | Contoh output asli tiap program, dipakai sebagai acuan saat screenshot |
+Di repo sudah tersedia lembar jawaban lengkap `Jawaban_UTS_AlgoPro.docx` (penjelasan, kode, data uji,
+output, dan 7 kotak kosong untuk screenshot), kode `program/soal1.cpp` sampai `soal5.cpp`, serta contoh output asli
+di `program/output_uji.txt`.
 
 ::: ringkasan
 Jawaban tertulis sudah lengkap. Sisa pekerjaanmu: (1) pahami tiap program, (2) jalankan sendiri,
@@ -211,13 +207,10 @@ int main()
 
 ### Penjelasan bagian penting
 
-| Baris kode | Artinya |
-|---|---|
-| `string nama;` | Wadah teks untuk nama lengkap. `int` tidak bisa menyimpan huruf |
-| `getline(cin, nama);` | Membaca seluruh baris yang diketik, misalnya `Andi Pratama Putra` |
-| `cin >> umur;` | Membaca angka umur |
-| `cout << endl;` | Mencetak satu baris kosong sebagai pemisah input dan output |
-| `umur + 1` | Dihitung langsung di dalam `cout`, nilai `umur` sendiri tidak berubah |
+- `string nama;` adalah wadah teks untuk nama lengkap. Tipe `int` tidak bisa menyimpan huruf.
+- `getline(cin, nama);` membaca seluruh baris yang diketik, misalnya `Andi Pratama Putra`.
+- `cout << endl;` yang berdiri sendiri mencetak satu baris kosong sebagai pemisah input dan output.
+- `umur + 1` dihitung langsung di dalam `cout`. Nilai variabel `umur` sendiri tidak berubah.
 
 ::: catatan
 Urutan baca di program ini sengaja **nama dulu, baru umur**. Bila dibalik (`cin >> umur` lalu
@@ -491,14 +484,10 @@ Jalankan program **tiga kali** agar ketiga cabang `if` teruji: input `7`, `0`, d
 ```text
 Masukkan angka: 7
 Positif
-```
 
-```text
 Masukkan angka: 0
 Nol
-```
 
-```text
 Masukkan angka: -3
 Negatif
 ```
@@ -634,18 +623,8 @@ Masukkan jumlah bilangan (n) : 0
 Nilai n harus lebih dari 0.
 ```
 
-Uji tambahan (semua negatif) untuk membuktikan `terbesar` tetap benar:
-
-```text
-Masukkan jumlah bilangan (n) : 3
-Bilangan ke-1 : -5
-Bilangan ke-2 : -2
-Bilangan ke-3 : -9
-
-Jumlah            : -16
-Rata-rata         : -5.33
-Bilangan terbesar : -2
-```
+Uji tambahan: dengan n = 3 dan bilangan -5, -2, -9, program menampilkan `Bilangan terbesar : -2`.
+Ini membuktikan cara patokan `i == 1` tetap benar untuk bilangan negatif.
 
 ::: peringatan
 - Memberi nilai awal `terbesar = 0` **tanpa** syarat `i == 1`. Bila semua bilangan negatif,
@@ -667,17 +646,6 @@ Cetak pola segitiga terbalik dengan **nested loop** (perulangan di dalam perulan
 diketik pengguna. **Angka genap diganti tanda `*`**. Uji untuk `n = 5` dan `n = 3`.
 Hint soal: pakai `if` dan operator sisa bagi `%`.
 
-Contoh tampilan dari soal (n = 5):
-
-```text
-Masukkan Jumlah Baris : 5
-1 * 3 * 5
-1 * 3 *
-1 * 3
-1 *
-1
-```
-
 ### Rancangan program
 
 Amati polanya dulu:
@@ -697,11 +665,8 @@ Kesimpulan:
   **turun** dari `n` sampai 1, dan **perulangan dalam** `j` berjalan dari 1 sampai `i`.
 - Untuk setiap `j`: bila genap (`j % 2 == 0`) cetak `*`, bila ganjil cetak angkanya.
 
-| Bagian | Isi |
-|---|---|
-| Input | `n` (jumlah baris, `int`) |
-| Proses | Loop luar `i = n` turun ke 1; loop dalam `j = 1` naik ke `i`; `if (j % 2 == 0)` pilih `*` atau `j` |
-| Output | Pola segitiga terbalik |
+Jadi: **input** `n` (`int`); **proses** loop luar `i` dari `n` turun ke 1, loop dalam `j` dari 1 naik ke `i`,
+`if (j % 2 == 0)` memilih `*` atau `j`; **output** pola segitiga terbalik.
 
 ### Langkah menulis program
 

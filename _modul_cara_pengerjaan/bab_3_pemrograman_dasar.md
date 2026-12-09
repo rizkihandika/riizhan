@@ -45,13 +45,9 @@ Keduanya mata kuliah yang sama. Folder repo memakai nama `UTS_DasarPemrograman/`
 5. (Opsional) **Lembar soal** `UTS_DasarPemrograman/bahan/Soal_UTS_DasarPemrograman.pdf`,
    untuk membandingkan soal dengan jawaban.
 
-Berkas pendukung lain di folder yang sama:
-
-| Berkas | Gunanya |
-|---|---|
-| `program/flowchart_soal5.png` | Gambar flowchart soal 5 (sudah tertempel di docx) |
-| `program/flowchart_soal5.dot` | "Sumber" gambar flowchart, hanya perlu bila ingin mengubah gambar |
-| `CATATAN_PROGRES.md` | Catatan keputusan, asumsi, dan sisa tugas |
+Berkas pendukung di folder yang sama: `program/flowchart_soal5.png` (gambar flowchart, sudah
+tertempel di docx), `program/flowchart_soal5.dot` (sumber gambar, hanya perlu bila ingin mengubahnya),
+dan `CATATAN_PROGRES.md` (catatan keputusan dan sisa tugas).
 
 ::: catatan
 Anda tidak perlu menginstal Dev-C++ atau menulis program C++ untuk UTS ini. Semua soal meminta
@@ -74,22 +70,9 @@ ketiganya.
 5. **Uji dengan tangan (trace).** Ambil satu masukan contoh, jalankan langkah demi langkah di kertas,
    cocokkan hasilnya dengan hitungan manual.
 
-Kerangka pseudocode yang dipakai di semua jawaban:
-
-```text
-PROGRAM NamaProgram
-{ penjelasan singkat apa yang dikerjakan program }
-
-DEKLARASI
-   namaVariabel : tipe      { arti variabel }
-
-DESKRIPSI
-   read(...)                { input }
-   ...                      { proses }
-   write(...)               { output }
-```
-
-Arti beberapa notasi:
+Kerangkanya: baris `PROGRAM NamaProgram` (judul) dan komentar singkat, lalu bagian `DEKLARASI`
+(daftar variabel beserta tipenya), lalu bagian `DESKRIPSI` (langkah-langkah: input, proses, output).
+Arti beberapa notasi yang dipakai:
 
 | Notasi | Arti | Contoh |
 |---|---|---|
@@ -108,13 +91,9 @@ Arti beberapa notasi:
 
 Ini soal esai pendek. Tidak ada hitungan. Yang dinilai adalah alasan yang masuk akal.
 
-### Konsep
-
-- **Algoritma** = urutan langkah logis untuk menyelesaikan masalah.
-- **Program** = algoritma yang sudah diterjemahkan ke bahasa pemrograman (misalnya C++).
-
-Jadi algoritma adalah "rencana", program adalah "pelaksanaannya". Rencana dibuat dulu supaya
-pelaksanaannya tidak salah arah.
+**Konsep.** Algoritma adalah urutan langkah logis untuk menyelesaikan masalah. Program adalah
+algoritma yang sudah diterjemahkan ke bahasa pemrograman (misalnya C++). Jadi algoritma adalah
+"rencana", program adalah "pelaksanaannya".
 
 ### Langkah menyusun jawaban
 
@@ -152,11 +131,9 @@ panjang; poinnya hanya 5%.
 Ada **dua** tugas di soal ini: (1) menulis algoritma, dan (2) membuat **penelusuran** (tabel trace)
 untuk masukan 1, 2, 3, 4, 5. Jangan lupa bagian kedua.
 
-### Konsep
-
-- **Kuadrat** suatu bilangan = bilangan itu dikali dirinya sendiri. Contoh: kuadrat 3 = 3 × 3 = 9.
-- **Perulangan `for`** dipakai karena banyaknya bilangan **sudah pasti**, yaitu 5.
-- **Akumulator**: variabel `jumlah` yang mula-mula 0, lalu setiap putaran ditambah hasil kuadrat.
+**Konsep.** *Kuadrat* = bilangan dikali dirinya sendiri (kuadrat 3 = 3 × 3 = 9). *Perulangan `for`*
+dipakai karena banyaknya bilangan **sudah pasti**, yaitu 5. Variabel `jumlah` berperan sebagai
+*akumulator*: mula-mula 0, lalu setiap putaran ditambah hasil kuadrat.
 
 ### Langkah menyusun jawaban
 
@@ -226,11 +203,9 @@ Cek manual: 1 + 4 + 9 + 16 + 25 = 55. Cocok.
 > diskon; (b) 200.000 sampai 1.000.000 memperoleh diskon 10%; (c) total pembelian ≥ 1.000.000
 > memperoleh diskon 15%. (25%)
 
-### Konsep
-
-- **Percabangan** (`if–then–else`): program memilih satu jalan dari beberapa kemungkinan.
-- Ada **3 kemungkinan** (0%, 10%, 15%), jadi dipakai **if–else bertingkat** (if di dalam else).
-- **Operator perbandingan**: `<` (kurang dari), `≥` (lebih dari atau sama dengan).
+**Konsep.** *Percabangan* (`if–then–else`) membuat program memilih satu jalan dari beberapa
+kemungkinan. Ada **3 kemungkinan** (0%, 10%, 15%), jadi dipakai **if–else bertingkat** (if di dalam
+else) dengan operator perbandingan `<` (kurang dari).
 
 ### Asumsi tentang batas 1.000.000
 
@@ -309,11 +284,9 @@ ditulis di lembar jawaban):
 
 | total | Cabang yang dipilih | persen | diskon | bayar |
 |---|---|---|---|---|
-| 150.000 | total < 200.000 | 0% | 0 | 150.000 |
 | 199.999 | total < 200.000 | 0% | 0 | 199.999 |
 | 200.000 | 200.000 ≤ total < 1.000.000 | 10% | 20.000 | 180.000 |
 | 1.000.000 | total ≥ 1.000.000 | 15% | 150.000 | 850.000 |
-| 1.500.000 | total ≥ 1.000.000 | 15% | 225.000 | 1.275.000 |
 :::
 
 ::: peringatan
@@ -330,12 +303,10 @@ ditulis di lembar jawaban):
 > Tuliskan algoritma untuk menghitung nilai mahasiswa: (a) Nilai = 30% UTS + 40% UAS + 30% Tugas;
 > (b) grade A jika nilai 85–100, B jika 75–84,99, C jika 60–74,99, dan D jika < 60. (25%)
 
-### Konsep
-
-- **Rata-rata berbobot**: tiap komponen dikali bobotnya (30% = 0.3, 40% = 0.4), lalu dijumlahkan.
-  Total bobot 0.3 + 0.4 + 0.3 = 1, jadi hasilnya tetap berskala 0–100.
-- **If–else bertingkat 3 lapis** untuk memilih satu dari 4 grade.
-- **Urutan pemeriksaan dari batas tertinggi** (85, lalu 75, lalu 60) dengan operator `≥`.
+**Konsep.** Nilai akhir adalah *rata-rata berbobot*: tiap komponen dikali bobotnya (30% = 0.3,
+40% = 0.4), lalu dijumlahkan. Total bobot 0.3 + 0.4 + 0.3 = 1, jadi hasilnya tetap berskala 0–100.
+Untuk memilih 1 dari 4 grade dipakai **if–else bertingkat 3 lapis**, diperiksa **dari batas tertinggi**
+(85, lalu 75, lalu 60) dengan operator `≥`.
 
 ### Asumsi yang dipakai
 
@@ -438,17 +409,13 @@ Terjemahkan pseudocode soal 4 baris demi baris:
 
 | Baris pseudocode | Menjadi simbol |
 |---|---|
-| (awal algoritma) | Terminator "Mulai" |
-| `read(uts, uas, tugas)` | Jajar genjang "Input uts, uas, tugas" |
+| awal dan akhir algoritma | Terminator "Mulai" dan "Selesai" |
+| `read(uts, uas, tugas)` / `write(nilai, grade)` | Jajar genjang Input / Output |
 | `nilai ← 0.3 * uts + ...` | Persegi panjang berisi rumus |
-| `if nilai ≥ 85` | Belah ketupat pertama |
-| `grade ← 'A'` | Persegi panjang di cabang **Ya** keputusan pertama |
-| `else if nilai ≥ 75` | Belah ketupat kedua, di cabang **Tidak** keputusan pertama |
-| `grade ← 'B'` / `'C'` | Persegi panjang di cabang **Ya** keputusan kedua / ketiga |
+| `if nilai ≥ 85` / `≥ 75` / `≥ 60` | Tiga belah ketupat bersusun; tiap cabang **Tidak** turun ke pemeriksaan berikutnya |
+| `grade ← 'A'` / `'B'` / `'C'` | Persegi panjang di cabang **Ya** keputusan pertama / kedua / ketiga |
 | `else grade ← 'D'` | Persegi panjang di cabang **Tidak** keputusan ketiga |
-| `endif` (tiga kali) | Semua cabang **bergabung** ke satu titik |
-| `write(nilai, grade)` | Jajar genjang "Output nilai, grade" |
-| (akhir algoritma) | Terminator "Selesai" |
+| `endif` (tiga kali) | Semua cabang **bergabung** ke satu titik sebelum Output |
 
 Aturan penting saat menggambar:
 
@@ -571,10 +538,8 @@ Contoh: nama "Budi Santoso" → `UTS_PD_BudiSantoso.pdf`.
 12. Pada kotak **File name**, ketik `UTS_PD_NamaAnda` (Word menambahkan `.pdf` sendiri).
 13. Pastikan pilihan **Optimize for: Standard** terpilih, lalu klik **Save**.
 
-**LibreOffice Writer:**
-
-10. Klik **File** → **Export As** → **Export as PDF...**
-11. Klik **Export**, lalu ketik nama `UTS_PD_NamaAnda` dan klik **Save**.
+(LibreOffice Writer: **File** → **Export As** → **Export as PDF...** → **Export**, beri nama
+`UTS_PD_NamaAnda`, klik **Save**.)
 
 **Google Docs (tanpa Word):**
 
