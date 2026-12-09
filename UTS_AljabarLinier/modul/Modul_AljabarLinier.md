@@ -88,7 +88,7 @@ Rentang nilai huruf di RPS: A (80–100), A− (77–79,99), B+ (74–76,99), B 
 Semua contoh hitung di modul ini sudah diperiksa ulang dengan program Python (aritmetika pecahan eksak), jadi Anda dapat memakainya sebagai acuan untuk mencocokkan hasil sendiri.
 
 ::: catatan
-**Notasi yang dipakai.** Matriks ditulis dengan huruf kapital ($A, B, C$), elemennya dengan huruf kecil berindeks ($a_{ij}$ = elemen baris ke-$i$ kolom ke-$j$). Vektor ditulis $\vec{u}$ atau $\mathbf{u}$. Operasi elementer baris ditulis $B_{ij}$, $B_i^{(k)}$, $B_{ij}^{(k)}$ dan operasi kolom $K_{ij}$, $K_i^{(k)}$, $K_{ij}^{(k)}$, mengikuti buku referensi RPS (Suryadi & Harini). Determinan ditulis $\det A$ atau $|A|$.
+**Notasi yang dipakai.** Matriks ditulis dengan huruf kapital ($A, B, C$), elemennya dengan huruf kecil berindeks ($a_{ij}$ = elemen baris ke-$i$ kolom ke-$j$). Vektor ditulis $\vec{u}$ atau $\mathbf{u}$. Operasi elementer baris ditulis $B_{ij}$, $B_i^{(k)}$, $B_{ij}^{(k)}$ dan operasi kolom $K_{ij}$, $K_i^{(k)}$, $K_{ij}^{(k)}$, mengikuti buku referensi RPS (Suryadi & Harini). Determinan ditulis $\det A$ atau $\left|\,A\,\right|$.
 :::
 
 ## Peta keterkaitan materi
@@ -1077,12 +1077,12 @@ Baris ke-3 menjadi nol tepat ketika $k - 3 = 0$. Jadi $r(A) = 2$ jika $k = 3$, d
 
 ## 7.1 Pengertian determinan
 
-**Determinan** adalah sebuah **bilangan (skalar)** yang dihitung dari matriks **persegi** $A$, ditulis $\det A$ atau $|A|$. Determinan memberi informasi penting:
+**Determinan** adalah sebuah **bilangan (skalar)** yang dihitung dari matriks **persegi** $A$, ditulis $\det A$ atau $\left|\,A\,\right|$. Determinan memberi informasi penting:
 
 - $\det A \neq 0$ berarti $A$ mempunyai invers, rank-nya penuh, dan SPL $A\mathbf x = \mathbf b$ mempunyai solusi tunggal;
-- secara geometris, $|\det A|$ untuk matriks $2\times 2$ adalah luas jajargenjang yang dibentuk oleh vektor-vektor barisnya ($3\times 3$: volume paralelepipedum).
+- secara geometris, $\left|\det A\,\right|$ untuk matriks $2\times 2$ adalah luas jajargenjang yang dibentuk oleh vektor-vektor barisnya ($3\times 3$: volume paralelepipedum).
 
-Penulisan $|A|$ memakai **garis tegak**, berbeda dengan kurung siku matriks: $\begin{bmatrix}4 & -3\\ 2 & 5\end{bmatrix}$ adalah matriks, sedangkan $\begin{vmatrix}4 & -3\\ 2 & 5\end{vmatrix}$ adalah bilangan.
+Penulisan $\left|\,A\,\right|$ memakai **garis tegak**, berbeda dengan kurung siku matriks: $\begin{bmatrix}4 & -3\\ 2 & 5\end{bmatrix}$ adalah matriks, sedangkan $\begin{vmatrix}4 & -3\\ 2 & 5\end{vmatrix}$ adalah bilangan.
 
 ## 7.2 Determinan orde dua
 
@@ -1090,7 +1090,8 @@ $$\det\begin{bmatrix}a & b\\ c & d\end{bmatrix} = \begin{vmatrix}a & b\\ c & d\e
 (hasil kali diagonal utama dikurangi hasil kali diagonal samping).
 
 ::: contoh
-$$\begin{vmatrix}4 & \mathord{-}3 \\ 2 & \phantom{-}5\end{vmatrix} = (4)(5) - (\mathord{-}3)(2) = 20 + 6 = 26, \qquad \begin{vmatrix}\mathord{-}2 & \phantom{-}7 \\ \phantom{-}3 & \mathord{-}1\end{vmatrix} = (\mathord{-}2)(\mathord{-}1) - (7)(3) = 2 - 21 = \mathord{-}19$$
+$$\begin{vmatrix}4 & \mathord{-}3 \\ 2 & \phantom{-}5\end{vmatrix} = (4)(5) - (\mathord{-}3)(2) = 20 + 6 = 26$$
+$$\begin{vmatrix}\mathord{-}2 & \phantom{-}7 \\ \phantom{-}3 & \mathord{-}1\end{vmatrix} = (\mathord{-}2)(\mathord{-}1) - (7)(3) = 2 - 21 = \mathord{-}19$$
 :::
 
 ## 7.3 Determinan orde tiga dengan aturan Sarrus
@@ -1392,17 +1393,17 @@ $$A = \begin{bmatrix}1 & 2 & \mathord{-}1 & 3 \\ 2 & 5 & \phantom{-}1 & 4 \\ 3 &
 
 ## Materi Prasyarat
 
-1. (a) $-7 + 12 = 5$; (b) $-12 - 10 = \mathord{-}22$; (c) $-9 + 9 = 0$.
-2. (a) $\tfrac{9}{12} - \tfrac{10}{12} = \mathord{-}\tfrac{1}{12}$; (b) $-\tfrac{18}{12} = \mathord{-}\tfrac32$; (c) $2 + 2 = 4$.
+1. \(a) $-7 + 12 = 5$; (b) $-12 - 10 = \mathord{-}22$; (c) $-9 + 9 = 0$.
+2. \(a) $\tfrac{9}{12} - \tfrac{10}{12} = \mathord{-}\tfrac{1}{12}$; (b) $-\tfrac{18}{12} = \mathord{-}\tfrac32$; (c) $2 + 2 = 4$.
 3. $a_{11}b_{12} + a_{12}b_{22} + a_{13}b_{32}$; $\;1 + 3 + 5 + 7 = 16$.
-4. (a) $x = 2$, $y = 3$; (b) $x = 1$, $y = 2$, $z = 3$ (cek ke ketiga persamaan).
+4. \(a) $x = 2$, $y = 3$; (b) $x = 1$, $y = 2$, $z = 3$ (cek ke ketiga persamaan).
 5. $\sqrt{1 + 4 + 4} = 3$; jarak $= \sqrt{3^2 + 4^2} = 5$.
 6. Misalnya $6 \div 3 = 2$ tetapi $3 \div 6 = \tfrac12$.
 
 ## Sesi 1
 
 1. Vektor, matriks, SPL, ruang vektor, transformasi vektor linier (lihat tabel 1.1).
-2. (a) dan (d) linier; (b) memuat $x^2$ dan (c) memuat $xy$, jadi tidak linier.
+2. \(a) dan (d) linier; (b) memuat $x^2$ dan (c) memuat $xy$, jadi tidak linier.
 3. Misalkan harga buku $b$ dan pulpen $p$: $3b + 2p = 40000$, $b + 4p = 30000$, atau $\begin{bmatrix}3 & 2\\ 1 & 4\end{bmatrix}\begin{bmatrix}b\\ p\end{bmatrix} = \begin{bmatrix}40000\\ 30000\end{bmatrix}$.
 4. Jawaban terbuka, misalnya kompresi citra, sistem rekomendasi (matriks pengguna–produk), analisis jaringan sosial, simulasi fisika dalam game.
 

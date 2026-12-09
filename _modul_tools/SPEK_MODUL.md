@@ -39,3 +39,8 @@ tambahkan **materi prasyarat** yang relevan (yang dibutuhkan untuk memahami sesi
   Lalu cek tampilan: `pdftoppm -r 50 -png -f <hal> -l <hal> file.pdf /scratchpad/prefix` dan lihat beberapa halaman
   (sampul, halaman berisi rumus, diagram, tabel, kode) dengan Read. Perbaiki bila ada yang rusak/terpotong.
 - Contoh format: `/home/user/riizhan/_modul_tools/contoh_format.md`.
+
+## Dependensi sistem untuk build ulang
+- `pandoc`, `graphviz` (`dot`), Playwright + Chromium.
+- Modul Aljabar Linier memakai font matematika `fonts-texgyre-math` (`apt-get install -y fonts-texgyre-math`);
+  tanpa font itu kurung matriks tidak memanjang.
