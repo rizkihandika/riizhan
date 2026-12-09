@@ -47,3 +47,7 @@ nav#TOC ul { list-style: none; padding-left: 1.1em; } nav#TOC > ul { padding-lef
 nav#TOC > ul > li { margin-top: 5px; font-weight: bold; } nav#TOC > ul > li > ul { font-weight: normal; }
 nav#TOC a { color: #1d1d1f; text-decoration: none; }
 a { color: #1d5fae; }
+/* matriks MathML: kurung/garis determinan setinggi matriks (tanpa font matematika di server) */
+mrow:has(> mtable > mtr:nth-child(2)) > mo[stretchy="true"] { display: inline-block; transform: scaleY(2.3); }
+mrow:has(> mtable > mtr:nth-child(3)) > mo[stretchy="true"] { transform: scaleY(3.5); }
+mtd { padding: 0.12em 0.4em; }

@@ -385,7 +385,7 @@ Nomor baris ditambahkan agar mudah menunjuk letak kesalahan.
 
 1. **Baca baris demi baris.** Cek tiga hal: titik koma `;` di akhir pernyataan, arah operator `<<` / `>>`,
    dan beda `=` (mengisi) dengan `==` (membandingkan).
-2. **Biarkan compiler membantu.** Ketik kode asli di Dev-C++ lalu tekan `F11`. Compiler akan menunjukkan
+2. **Biarkan compiler membantu.** Ketik kode asli di Dev-C++ (misalnya disimpan sebagai `soal3_asli.cpp`), lalu tekan `F11`. Compiler akan menunjukkan
    error beserta nomor barisnya. Contoh pesan dari compiler GCC (yang juga dipakai Dev-C++):
 
 ```text

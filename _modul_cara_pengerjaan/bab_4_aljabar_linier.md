@@ -1,14 +1,5 @@
 # Aljabar Linier
 
-```{=html}
-<style>
-/* Penyesuaian tampilan matriks (kurung/garis determinan setinggi matriks) */
-mrow:has(> mtable > mtr:nth-child(2)) > mo[stretchy="true"] { display: inline-block; transform: scaleY(2.3); }
-mrow:has(> mtable > mtr:nth-child(3)) > mo[stretchy="true"] { transform: scaleY(3.5); }
-mtd { padding: 0.12em 0.4em; }
-</style>
-```
-
 Bab ini menjelaskan cara mengerjakan UTS Aljabar Linier langkah demi langkah.
 Semua angka di sini sama dengan lembar jawaban yang sudah ada di repo.
 File lembar jawabannya: `Jawaban_UTS_ALIN_ganjil.docx` di folder `UTS_AljabarLinier`.
