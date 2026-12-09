@@ -1,5 +1,14 @@
 # Aljabar Linier
 
+```{=html}
+<style>
+/* Penyesuaian tampilan matriks (kurung/garis determinan setinggi matriks) */
+mrow:has(> mtable > mtr:nth-child(2)) > mo[stretchy="true"] { display: inline-block; transform: scaleY(2.3); }
+mrow:has(> mtable > mtr:nth-child(3)) > mo[stretchy="true"] { transform: scaleY(3.5); }
+mtd { padding: 0.12em 0.4em; }
+</style>
+```
+
 Bab ini menjelaskan cara mengerjakan UTS Aljabar Linier langkah demi langkah.
 Semua angka di sini sama dengan lembar jawaban yang sudah ada di repo,
 yaitu `UTS_AljabarLinier/Jawaban_UTS_ALIN_ganjil.docx`.
@@ -191,12 +200,14 @@ tanyakan kepada dosen di forum sebelum batas waktu.
 **Langkah 1. Lakukan $B_3^{(2)}$.** Hanya baris 3 yang berubah.
 Baris 3 lama $= (-3,\ 2,\ 5)$. Kalikan setiap angkanya dengan 2:
 $$2\cdot(-3,\ 2,\ 5) = (2\cdot(-3),\ 2\cdot 2,\ 2\cdot 5) = (-6,\ 4,\ 10)$$
-$$A \xrightarrow{B_3^{(2)}} \begin{bmatrix} 2 & -1 & 3 \\ 1 & 4 & -2 \\ -6 & 4 & 10 \end{bmatrix}$$
+Hasil setelah $B_3^{(2)}$ (baris 1 dan 2 tetap):
+$$\begin{bmatrix} 2 & -1 & 3 \\ 1 & 4 & -2 \\ -3 & 2 & 5 \end{bmatrix} \;\Rightarrow\; \begin{bmatrix} 2 & -1 & 3 \\ 1 & 4 & -2 \\ -6 & 4 & 10 \end{bmatrix}$$
 
 **Langkah 2. Lakukan $B_2^{(-3)}$ pada matriks hasil Langkah 1.** Hanya baris 2 yang berubah.
 Baris 2 $= (1,\ 4,\ -2)$. Kalikan setiap angkanya dengan $-3$:
 $$-3\cdot(1,\ 4,\ -2) = (-3\cdot 1,\ -3\cdot 4,\ -3\cdot(-2)) = (-3,\ -12,\ 6)$$
-$$\begin{bmatrix} 2 & -1 & 3 \\ 1 & 4 & -2 \\ -6 & 4 & 10 \end{bmatrix} \xrightarrow{B_2^{(-3)}} \begin{bmatrix} 2 & -1 & 3 \\ -3 & -12 & 6 \\ -6 & 4 & 10 \end{bmatrix}$$
+Hasil setelah $B_2^{(-3)}$ (baris 1 dan 3 tetap):
+$$\begin{bmatrix} 2 & -1 & 3 \\ 1 & 4 & -2 \\ -6 & 4 & 10 \end{bmatrix} \;\Rightarrow\; \begin{bmatrix} 2 & -1 & 3 \\ -3 & -12 & 6 \\ -6 & 4 & 10 \end{bmatrix}$$
 
 ### Hasil akhir
 

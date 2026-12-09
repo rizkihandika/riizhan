@@ -132,30 +132,15 @@ Soal 1 punya dua bagian: (1) **teori**, yaitu beda `cin >>` dan `getline(cin, ..
 | `endl` | Pindah ke baris baru (seperti `"\n"`) sekaligus mengosongkan (*flush*) buffer output, jadi teks langsung tampil | Mengakhiri baris output |
 
 ::: contoh
-Apa yang terjadi bila nama lengkap dibaca dengan `cin >>`? Program kecil ini menunjukkannya.
-
-```cpp
-#include <iostream>
-#include <string>
-using namespace std;
-
-int main()
-{
-    string nama;
-    cout << "Masukkan nama lengkap : ";
-    cin >> nama;
-    cout << "Yang terbaca: " << nama << endl;
-    return 0;
-}
-```
+Bila nama dibaca dengan `cin >> nama;` (bukan `getline`) lalu diketik `Andi Pratama Putra`, yang tersimpan
+hanya kata pertama:
 
 ```text
 Masukkan nama lengkap : Andi Pratama Putra
 Yang terbaca: Andi
 ```
 
-Yang masuk ke variabel hanya `Andi`. Kata `Pratama Putra` tertinggal di buffer.
-Karena itu Soal 1 memakai `getline`.
+Kata `Pratama Putra` tertinggal di buffer. Karena itu Soal 1 memakai `getline`.
 :::
 
 ### Rancangan program
@@ -421,14 +406,14 @@ soal3_asli.cpp:15:18: error: expected ';' before 'return'
 
 Lembar jawaban mencatat 6 kesalahan (lebih dari minimal 5):
 
-| No | Baris | Kesalahan | Perbaikan |
-|---|---|---|---|
-| 1 | 2 | `using namespace std` tidak diakhiri titik koma | `using namespace std;` |
-| 2 | 5 | Deklarasi `int angka` tidak diakhiri titik koma | `int angka;` |
-| 3 | 7 | Arah operator salah: `<<` untuk output, input memakai `>>` | `cin >> angka;` |
-| 4 | 8 | Titik koma setelah `if (...)` membuat `if` kosong; blok `{ }` tidak lagi dikontrol `if`, dan `else` di baris 12 kehilangan pasangan | `if (angka > 0)` tanpa `;` |
-| 5 | 12 | `angka = 0` adalah penugasan (mengisi angka dengan 0), bukan perbandingan; kondisinya selalu salah | `else if (angka == 0)` |
-| 6 | 15 | `cout << "Negatif"` tidak diakhiri titik koma | `cout << "Negatif";` |
+| Baris | Kesalahan | Perbaikan |
+|---|---|---|
+| 2 | `using namespace std` tidak diakhiri titik koma | `using namespace std;` |
+| 5 | Deklarasi `int angka` tidak diakhiri titik koma | `int angka;` |
+| 7 | Arah operator salah. `<<` untuk output, input memakai `>>` | `cin >> angka;` |
+| 8 | Titik koma setelah `if (...)` membuat `if` kosong. Blok `{ }` lepas dari `if`, dan `else` di baris 12 kehilangan pasangan | `if (angka > 0)` tanpa `;` |
+| 12 | `angka = 0` adalah penugasan (mengisi 0), bukan perbandingan. Kondisinya selalu salah | `else if (angka == 0)` |
+| 15 | `cout << "Negatif"` tidak diakhiri titik koma | `cout << "Negatif";` |
 
 Tambahan (bukan error): output tidak diakhiri `endl`, sehingga hasil menempel dengan teks berikutnya di
 konsol. Pada versi perbaikan ditambahkan `<< endl`.
@@ -799,11 +784,7 @@ dan contoh output di lembar jawaban agar sama dengan screenshot. Penilai akan me
 
 - [ ] Saya paham perbedaan `cin >>`, `getline`, dan fungsi `endl` (Soal 1).
 - [ ] Kelima program sudah saya ketik dan jalankan sendiri tanpa error.
-- [ ] Screenshot 1: Soal 1 (Andi Pratama Putra, 19) sudah ditempel di 1.d.
-- [ ] Screenshot 2 dan 3: Soal 2 data uji 1 (80, 75, 90) dan data uji 2 (50, 45, 60) sudah ditempel di 2.d.
-- [ ] Screenshot 4: Soal 3 (input 7, 0, -3) sudah ditempel di 3.e.
-- [ ] Screenshot 5: Soal 4 (n = 5; 12, -4, 25, 7, 18) sudah ditempel di 4.d.
-- [ ] Screenshot 6 dan 7: Soal 5 (n = 5 dan n = 3) sudah ditempel di 5.d.
+- [ ] Ketujuh screenshot sudah ditempel di kotak yang benar (1.d; 2.d dua kotak; 3.e; 4.d; 5.d dua kotak).
 - [ ] Setiap screenshot memperlihatkan kode **dan** output.
 - [ ] Output di screenshot sama dengan output yang tertulis di lembar jawaban.
 - [ ] Tidak ada lagi tulisan "[Tempel screenshot kode + output di sini]".
