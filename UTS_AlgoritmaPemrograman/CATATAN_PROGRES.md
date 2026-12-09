@@ -57,3 +57,6 @@ Contoh pola soal 5 (n = 5):
 1. Jalankan tiap program di Dev-C++ atau cpp.sh dengan data uji di `program/output_uji.txt`.
 2. Screenshot kode + output (soal 2: dua data uji; soal 5: n = 5 dan n = 3) → tempel di lembar jawaban.
 3. Isi identitas, ekspor PDF, unggah ke LMS.
+
+## Modul belajar
+- `Modul_AlgoritmaPemrograman.pdf` (sumber `modul/Modul_AlgoritmaPemrograman.md`): modul berbasis RPS, fokus sesi 1–7 + prasyarat + gambaran sesi 9–15. Dibuat 9 Des 2026; tidak berisi jawaban soal UTS.

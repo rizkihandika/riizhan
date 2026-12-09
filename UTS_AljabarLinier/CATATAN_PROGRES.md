@@ -76,3 +76,6 @@ Soal Ganjil no 4–5 setelah substitusi (cek ulang saat sesi):
 
 ## Tugas mahasiswa
 1. Isi identitas, ekspor PDF dengan nama `Nama_NIM_jenis soal`, unggah ke LMS.
+
+## Modul belajar
+- `Modul_AljabarLinier.pdf` (sumber `modul/Modul_AljabarLinier.md`): modul berbasis RPS, fokus sesi 1–7 + prasyarat + gambaran sesi 9–15. Dibuat 9 Des 2026; tidak berisi jawaban soal UTS.

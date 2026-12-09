@@ -58,3 +58,6 @@ tabel PK/FK jadi, atau flowchart jadi.
 1. Tulis jawaban sendiri, gambar flowchart soal 4.
 2. Rekam video pengerjaan 1 soal, tulis link-nya di lembar jawaban.
 3. Ekspor PDF `UTS_PTKI_<NIM>_<NAMA>.pdf`, unggah ke LMS.
+
+## Modul belajar
+- `Modul_PTKI.pdf` (sumber `modul/Modul_PTKI.md`): modul berbasis RPS, fokus sesi 1–7 + prasyarat + gambaran sesi 9–15. Dibuat 9 Des 2026; tidak berisi jawaban soal UTS.

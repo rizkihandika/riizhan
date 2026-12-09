@@ -50,3 +50,6 @@ Catatan ini dipakai agar pengerjaan bisa dilanjutkan di sesi baru. Hanya untuk m
 
 ## Tugas mahasiswa
 1. Isi nama (dan NIM bila perlu), ekspor PDF `UTS_PD_<Nama>.pdf`, unggah ke LMS.
+
+## Modul belajar
+- `Modul_DasarPemrograman.pdf` (sumber `modul/Modul_DasarPemrograman.md`): modul berbasis RPS, fokus sesi 1–7 + prasyarat + gambaran sesi 9–15. Dibuat 9 Des 2026; tidak berisi jawaban soal UTS.

@@ -65,3 +65,6 @@ Jawaban memakai arti Stallings (AC ← AC + isi memori) dan menyebut asumsi ini 
 
 ## Tugas mahasiswa
 1. Isi nama & NIM, ekspor PDF dengan nama `NAMA NIM.pdf`, unggah ke LMS.
+
+## Modul belajar
+- `Modul_ArsitekturOrganisasiKomputer.pdf` (sumber `modul/Modul_ArsitekturOrganisasiKomputer.md`): modul berbasis RPS, fokus sesi 1–7 + prasyarat + gambaran sesi 9–15. Dibuat 9 Des 2026; tidak berisi jawaban soal UTS.

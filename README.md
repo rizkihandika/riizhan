@@ -16,6 +16,23 @@ ada di `CATATAN_PROGRES.md` di dalam folder masing-masing, jadi catatannya tidak
 | `UTS_AlgoritmaPemrograman/` | Algoritma & Pemrograman | Yunan Fauzi Wijaya | 5 program C++ + screenshot | PDF (tidak ditentukan) | ⏳ Rencana siap |
 | `UTS_PTKI/` | Pengantar Teknologi Komunikasi & Informatika | Winarsih | 4 studi kasus + video | PDF `UTS_PTKI_NIM_NAMA.pdf` | ⏳ Rencana siap – mode bimbingan (soal melarang Generative AI) |
 
+## Modul belajar (PDF, berbasis RPS)
+
+Modul lengkap per mata kuliah: peta MK, materi prasyarat, materi mendalam sesi 1–7 (bahan UTS),
+gambaran besar sesi 9–15, persiapan UTS, latihan + kunci, glosarium. Contoh/latihan tidak memakai soal UTS.
+
+| Mata kuliah | File | Halaman |
+|---|---|---|
+| Algoritma & Pemrograman | `UTS_AlgoritmaPemrograman/Modul_AlgoritmaPemrograman.pdf` | 89 |
+| Aljabar Linier | `UTS_AljabarLinier/Modul_AljabarLinier.pdf` | 57 |
+| Arsitektur & Organisasi Komputer | `UTS_ArsitekturOrganisasiKomputer/Modul_ArsitekturOrganisasiKomputer.pdf` | 71 |
+| Dasar Pemrograman | `UTS_DasarPemrograman/Modul_DasarPemrograman.pdf` | 72 |
+| PTKI | `UTS_PTKI/Modul_PTKI.pdf` | 64 |
+| Pemrograman Visual | – (RPS belum ada di repo) | – |
+
+Sumber Markdown ada di `UTS_<Matkul>/modul/`; build ulang: `python3 _modul_tools/build.py <modul.md> <modul.pdf>`
+(lihat `_modul_tools/SPEK_MODUL.md`).
+
 ## Struktur tiap folder
 
 ```
